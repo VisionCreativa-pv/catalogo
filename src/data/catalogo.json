@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 211,
-  "generado": "2026-12-14T21:33:51.289Z",
+  "folioSiguiente": 216,
+  "generado": "2026-12-14T21:38:08.413Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2167,6 +2167,91 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0398,
               "porcentajeColorido": 0.7001
+            }
+          ]
+        },
+        {
+          "numero": "0211",
+          "sku": "SINO0211",
+          "imagenes": [
+            {
+              "archivo": "23.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0024,
+              "porcentajeColorido": 0.8289
+            }
+          ]
+        },
+        {
+          "numero": "0212",
+          "sku": "INOD0212",
+          "imagenes": [
+            {
+              "archivo": "24.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0192,
+              "porcentajeColorido": 0.7274
+            }
+          ]
+        },
+        {
+          "numero": "0213",
+          "sku": "ODES0213",
+          "imagenes": [
+            {
+              "archivo": "31.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0373,
+              "porcentajeColorido": 0.8078
+            }
+          ]
+        },
+        {
+          "numero": "0214",
+          "sku": "NEDO0214",
+          "imagenes": [
+            {
+              "archivo": "32.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.077,
+              "porcentajeColorido": 0.7656
+            }
+          ]
+        },
+        {
+          "numero": "0215",
+          "sku": "OSED0215",
+          "imagenes": [
+            {
+              "archivo": "33.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.044,
+              "porcentajeColorido": 0.8333
             }
           ]
         }
