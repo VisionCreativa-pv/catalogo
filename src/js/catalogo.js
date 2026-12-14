@@ -4,6 +4,51 @@ const RUTA_CONFIGURACION = './data/configuracion.json';
 let catalogo = null;
 let configuracion = null;
 
+function normalizarTexto(valor) {
+    return String(valor || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .trim()
+        .toLocaleLowerCase('es');
+}
+
+function obtenerCategoriasIgnoradas(configuracion) {
+    const listas = [
+        configuracion?.categoriasIgnoradas,
+        configuracion?.categorias?.ignoradas,
+        configuracion?.home?.categorias?.ignoradas,
+        configuracion?.ignorarCategorias
+    ];
+
+    const nombres = listas
+        .filter(Array.isArray)
+        .flat()
+        .map(normalizarTexto)
+        .filter(Boolean);
+
+    return new Set(nombres);
+}
+
+export function filtrarCategoriasIgnoradas(datos, configuracion) {
+    if (!datos || !Array.isArray(datos.categorias)) {
+        return datos;
+    }
+
+    const ignoradas = obtenerCategoriasIgnoradas(configuracion);
+
+    if (!ignoradas.size) {
+        return datos;
+    }
+
+    datos.categorias = datos.categorias.filter(categoria =>
+        ![categoria?.carpeta, categoria?.nombre, categoria?.prefijo]
+            .map(normalizarTexto)
+            .some(valor => valor && ignoradas.has(valor))
+    );
+
+    return datos;
+}
+
 function normalizarVistaPorNombre(imagen = {}) {
     const coincidencia = String(imagen.archivo || '').match(/-([CT])-([FB])(?:\.[^.]+)$/i);
     if (!coincidencia) return imagen;
@@ -37,6 +82,8 @@ export async function cargarCatalogo() {
     }
 
     catalogo = await respuesta.json();
+    configuracion = configuracion || await cargarConfiguracion();
+    filtrarCategoriasIgnoradas(catalogo, configuracion);
     catalogo.categorias?.forEach(categoria => {
         categoria.productos?.forEach(producto => {
             if (Array.isArray(producto.imagenes)) {

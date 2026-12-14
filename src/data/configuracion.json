@@ -4,6 +4,9 @@
     "logo": "hero/logo.png"
   },
 
+  "categoriasIgnoradas": [],
+  "mostrarPestanaTodos": true,
+
   "home": {
     "tema": "default",
 

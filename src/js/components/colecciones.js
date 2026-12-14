@@ -1181,6 +1181,14 @@ function ocultarCabeceraGeneral(){
 
     }
 
+
+}
+
+
+function mostrarPestanaTodos() {
+    return configuracionActual?.mostrarPestanaTodos !== false
+        && configuracionActual?.mostrarTodos !== false
+        && configuracionActual?.home?.categorias?.mostrarTodos !== false;
 }
 
 
@@ -1205,9 +1213,15 @@ function configurarCategorias(catalogo){
 
     nav.replaceChildren();
     const categorias = Array.isArray(catalogo?.categorias) ? catalogo.categorias : [];
-    const opciones = [{ nombre: 'Todos', categoria: null }, ...categorias
-        .filter(categoria => Array.isArray(categoria.productos) && categoria.productos.length)
-        .map(categoria => ({ nombre: categoria.nombre || categoria.carpeta, categoria }))];
+    const categoriasConProductos = categorias
+        .filter(categoria => Array.isArray(categoria.productos) && categoria.productos.length);
+    const opciones = [
+        ...(mostrarPestanaTodos()
+            ? [{ nombre: 'Todos', categoria: null }]
+            : []),
+        ...categoriasConProductos
+            .map(categoria => ({ nombre: categoria.nombre || categoria.carpeta, categoria }))
+    ];
 
     opciones.forEach(({ nombre, categoria }, indice) => {
         const boton = document.createElement('button');
@@ -1269,10 +1283,20 @@ export function renderizarColecciones(
     configurarCategorias(catalogo);
 
 
-    activarBotonTodos();
+    if (mostrarPestanaTodos()) {
+        activarBotonTodos();
+        renderizarTodasLasCategorias();
+    } else {
+        const primeraCategoria = obtenerCategorias().find(categoria =>
+            Array.isArray(categoria.productos) && categoria.productos.length
+        );
 
-
-    renderizarTodasLasCategorias();
+        if (primeraCategoria) {
+            mostrarCategoria(primeraCategoria.nombre || primeraCategoria.carpeta);
+        } else {
+            obtenerContenedor()?.replaceChildren();
+        }
+    }
 
 
     console.log(
