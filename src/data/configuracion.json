@@ -4,8 +4,8 @@
     "logo": "hero/logo.png"
   },
 
-  "categoriasIgnoradas": [],
-  "mostrarPestanaTodos": true,
+  "categoriasIgnoradas": ["san judas"],
+  "mostrarPestanaTodos": false,
 
   "home": {
     "tema": "default",
