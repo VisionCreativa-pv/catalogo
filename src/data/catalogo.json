@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 221,
-  "generado": "2026-12-14T21:41:52.007Z",
+  "folioSiguiente": 226,
+  "generado": "2026-12-14T21:46:34.807Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2337,6 +2337,91 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0757,
               "porcentajeColorido": 0.6718
+            }
+          ]
+        },
+        {
+          "numero": "0221",
+          "sku": "IDIS0221",
+          "imagenes": [
+            {
+              "archivo": "40.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0616,
+              "porcentajeColorido": 0.8024
+            }
+          ]
+        },
+        {
+          "numero": "0222",
+          "sku": "NISO0222",
+          "imagenes": [
+            {
+              "archivo": "41.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0164,
+              "porcentajeColorido": 0.9078
+            }
+          ]
+        },
+        {
+          "numero": "0223",
+          "sku": "ONOS0223",
+          "imagenes": [
+            {
+              "archivo": "42.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0268,
+              "porcentajeColorido": 0.7864
+            }
+          ]
+        },
+        {
+          "numero": "0224",
+          "sku": "NENI0224",
+          "imagenes": [
+            {
+              "archivo": "43.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.112,
+              "porcentajeColorido": 0.5693
+            }
+          ]
+        },
+        {
+          "numero": "0225",
+          "sku": "ESEN0225",
+          "imagenes": [
+            {
+              "archivo": "44.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0445,
+              "porcentajeColorido": 0.8593
             }
           ]
         }
