@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 216,
-  "generado": "2026-12-14T21:38:08.413Z",
+  "folioSiguiente": 221,
+  "generado": "2026-12-14T21:41:52.007Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2252,6 +2252,91 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.044,
               "porcentajeColorido": 0.8333
+            }
+          ]
+        },
+        {
+          "numero": "0216",
+          "sku": "DIDI0216",
+          "imagenes": [
+            {
+              "archivo": "34.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0328,
+              "porcentajeColorido": 0.8574
+            }
+          ]
+        },
+        {
+          "numero": "0217",
+          "sku": "DESE0217",
+          "imagenes": [
+            {
+              "archivo": "36.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0902,
+              "porcentajeColorido": 0.8039
+            }
+          ]
+        },
+        {
+          "numero": "0218",
+          "sku": "ONID0218",
+          "imagenes": [
+            {
+              "archivo": "37.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1011,
+              "porcentajeColorido": 0.764
+            }
+          ]
+        },
+        {
+          "numero": "0219",
+          "sku": "SISO0219",
+          "imagenes": [
+            {
+              "archivo": "38.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0439,
+              "porcentajeColorido": 0.7945
+            }
+          ]
+        },
+        {
+          "numero": "0220",
+          "sku": "EDOD0220",
+          "imagenes": [
+            {
+              "archivo": "39.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0757,
+              "porcentajeColorido": 0.6718
             }
           ]
         }
