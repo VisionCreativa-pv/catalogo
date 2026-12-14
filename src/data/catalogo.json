@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 243,
-  "generado": "2026-12-14T22:04:06.309Z",
+  "folioSiguiente": 249,
+  "generado": "2026-12-14T22:15:55.247Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2132,6 +2132,108 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.044,
               "porcentajeColorido": 0.5892
+            }
+          ]
+        },
+        {
+          "numero": "0243",
+          "sku": "ROWI0243",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-16.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0513,
+              "porcentajeColorido": 0.6998
+            }
+          ]
+        },
+        {
+          "numero": "0244",
+          "sku": "STHP0244",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-17.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.04,
+              "porcentajeColorido": 0.589
+            }
+          ]
+        },
+        {
+          "numero": "0245",
+          "sku": "HOCO0245",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-18.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0196,
+              "porcentajeColorido": 0.7425
+            }
+          ]
+        },
+        {
+          "numero": "0246",
+          "sku": "OSAS0246",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-19.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0396,
+              "porcentajeColorido": 0.7331
+            }
+          ]
+        },
+        {
+          "numero": "0247",
+          "sku": "DDPM0247",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-20.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0495,
+              "porcentajeColorido": 0.5828
+            }
+          ]
+        },
+        {
+          "numero": "0248",
+          "sku": "DSES0248",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-21.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0419,
+              "porcentajeColorido": 0.7197
             }
           ]
         }
