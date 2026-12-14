@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 206,
-  "generado": "2026-12-14T21:29:28.873Z",
+  "folioSiguiente": 211,
+  "generado": "2026-12-14T21:33:51.289Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2082,6 +2082,91 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0357,
               "porcentajeColorido": 0.7221
+            }
+          ]
+        },
+        {
+          "numero": "0206",
+          "sku": "DODI0206",
+          "imagenes": [
+            {
+              "archivo": "10.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0295,
+              "porcentajeColorido": 0.7811
+            }
+          ]
+        },
+        {
+          "numero": "0207",
+          "sku": "ISON0207",
+          "imagenes": [
+            {
+              "archivo": "11.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0146,
+              "porcentajeColorido": 0.8116
+            }
+          ]
+        },
+        {
+          "numero": "0208",
+          "sku": "DEDO0208",
+          "imagenes": [
+            {
+              "archivo": "12.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1084,
+              "porcentajeColorido": 0.601
+            }
+          ]
+        },
+        {
+          "numero": "0209",
+          "sku": "OSID0209",
+          "imagenes": [
+            {
+              "archivo": "13.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.018,
+              "porcentajeColorido": 0.8226
+            }
+          ]
+        },
+        {
+          "numero": "0210",
+          "sku": "DESE0210",
+          "imagenes": [
+            {
+              "archivo": "14.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0398,
+              "porcentajeColorido": 0.7001
             }
           ]
         }
