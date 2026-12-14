@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 263,
-  "generado": "2026-12-14T23:35:37.201Z",
+  "folioSiguiente": 264,
+  "generado": "2026-12-14T23:43:25.462Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2472,6 +2472,23 @@
               "necesitaContraste": true,
               "porcentajeClaro": 0.1132,
               "porcentajeColorido": 0.4235
+            }
+          ]
+        },
+        {
+          "numero": "0263",
+          "sku": "CIXI0263",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (9).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1433,
+              "porcentajeColorido": 0.7004
             }
           ]
         }
