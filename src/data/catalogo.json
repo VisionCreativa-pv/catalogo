@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 195,
-  "generado": "2026-12-14T21:00:09.268Z",
+  "folioSiguiente": 203,
+  "generado": "2026-12-14T21:05:20.130Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -1895,6 +1895,142 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0286,
               "porcentajeColorido": 0.7802
+            }
+          ]
+        },
+        {
+          "numero": "0195",
+          "sku": "ININ0195",
+          "imagenes": [
+            {
+              "archivo": "15.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0167,
+              "porcentajeColorido": 0.8524
+            }
+          ]
+        },
+        {
+          "numero": "0196",
+          "sku": "SIDO0196",
+          "imagenes": [
+            {
+              "archivo": "16.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0,
+              "porcentajeColorido": 0.9032
+            }
+          ]
+        },
+        {
+          "numero": "0197",
+          "sku": "IDOS0197",
+          "imagenes": [
+            {
+              "archivo": "17.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0476,
+              "porcentajeColorido": 0.5171
+            }
+          ]
+        },
+        {
+          "numero": "0198",
+          "sku": "NEDO0198",
+          "imagenes": [
+            {
+              "archivo": "18.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0452,
+              "porcentajeColorido": 0.7179
+            }
+          ]
+        },
+        {
+          "numero": "0199",
+          "sku": "ONOD0199",
+          "imagenes": [
+            {
+              "archivo": "19.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.008,
+              "porcentajeColorido": 0.8658
+            }
+          ]
+        },
+        {
+          "numero": "0200",
+          "sku": "OSES0200",
+          "imagenes": [
+            {
+              "archivo": "20.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0006,
+              "porcentajeColorido": 0.8196
+            }
+          ]
+        },
+        {
+          "numero": "0201",
+          "sku": "SOSI0201",
+          "imagenes": [
+            {
+              "archivo": "21.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0,
+              "porcentajeColorido": 0.0015
+            }
+          ]
+        },
+        {
+          "numero": "0202",
+          "sku": "EDOD0202",
+          "imagenes": [
+            {
+              "archivo": "22.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0049,
+              "porcentajeColorido": 0.8171
             }
           ]
         }
