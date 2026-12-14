@@ -2,6 +2,9 @@
   obtenerConfiguracionPlayera
 } from '../motor/playeras.js';
 import {
+  obtenerRutaImagen
+} from '../catalogo.js';
+import {
     abrirProducto
 } from './producto-view.js';
 import {
@@ -67,16 +70,7 @@ function obtenerRutaDiseño(
   }
 
 
-  return (
-    './diseños/' +
-    encodeURIComponent(
-      categoria.carpeta
-    ) +
-    '/' +
-    encodeURIComponent(
-      imagen.archivo
-    )
-  );
+  return obtenerRutaImagen(categoria, imagen);
 }
 
 

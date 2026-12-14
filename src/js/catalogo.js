@@ -237,11 +237,13 @@ export function obtenerRutaImagen(
     categoria,
     imagen
 ) {
+    const archivoOptimizado = String(imagen.archivo || '')
+        .replace(/\.png$/i, '.webp');
 
     return (
         `./diseños/` +
         `${encodeURIComponent(categoria.carpeta)}/` +
-        `${encodeURIComponent(imagen.archivo)}`
+        `${encodeURIComponent(archivoOptimizado)}`
     );
 }
 

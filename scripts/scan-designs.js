@@ -1,6 +1,12 @@
 ﻿import fs from 'node:fs';
 import path from 'node:path';
 import { PNG } from 'pngjs';
+import {
+  categoriaEstaIgnorada,
+  normalizarCategoria,
+  obtenerPrefijoCategoria,
+  obtenerCategoriasIgnoradas
+} from './categorias.js';
 
 /*
 ==========================================================
@@ -19,6 +25,14 @@ const ARCHIVO_SALIDA =
     'src',
     'data',
     'catalogo.json'
+  );
+
+const ARCHIVO_CONFIGURACION =
+  path.join(
+    RAIZ,
+    'src',
+    'data',
+    'configuracion.json'
   );
 
 const ALPHA_MINIMO = 32;
@@ -312,28 +326,6 @@ OBTENER PREFIJO
 ==========================================================
 */
 
-function obtenerPrefijo(nombreCategoria) {
-
-  const limpio =
-    nombreCategoria
-      .replace(
-        /[^a-zA-ZÁÉÍÓÚÜÑáéíóúüñ]/g,
-        ''
-      )
-      .toUpperCase();
-
-
-  return limpio
-    .normalize('NFD')
-    .replace(
-      /[\u0300-\u036f]/g,
-      ''
-    )
-    .slice(0, 3);
-
-}
-
-
 function crearLetrasSKU(nombreOriginal, semillaTexto) {
   const letras = String(nombreOriginal || '')
     .normalize('NFD')
@@ -395,7 +387,7 @@ async function escanearCategoria(
 
 
   const prefijo =
-    obtenerPrefijo(
+    obtenerPrefijoCategoria(
       nombreCategoria
     );
 
@@ -698,6 +690,11 @@ async function main() {
         )
     );
 
+  const configuracion = JSON.parse(
+    fs.readFileSync(ARCHIVO_CONFIGURACION, 'utf8')
+  );
+  const categoriasIgnoradas =
+    obtenerCategoriasIgnoradas(configuracion);
 
   const resultadoCategorias = [];
 
@@ -706,6 +703,29 @@ async function main() {
     const nombreCategoria
     of categorias
   ) {
+
+    const categoriaAnterior =
+      catalogoAnterior?.categorias?.find(
+        categoria =>
+          normalizarCategoria(categoria.carpeta) ===
+          normalizarCategoria(nombreCategoria)
+      );
+    const referenciaCategoria = {
+      carpeta: nombreCategoria,
+      nombre: categoriaAnterior?.nombre || nombreCategoria,
+      prefijo: categoriaAnterior?.prefijo || obtenerPrefijoCategoria(nombreCategoria)
+    };
+
+    if (categoriaEstaIgnorada(referenciaCategoria, categoriasIgnoradas)) {
+      if (categoriaAnterior) {
+        resultadoCategorias.push(categoriaAnterior);
+      }
+
+      console.log(
+        `⏭ Categoría inhabilitada, se conserva su catálogo sin leer sus imágenes: ${nombreCategoria}`
+      );
+      continue;
+    }
 
     const categoria =
       await escanearCategoria(

@@ -10,6 +10,7 @@ on:
       - 'hero/**'
       - 'src/**'
       - 'scripts/scan-designs.js'
+      - 'scripts/categorias.js'
       - 'scripts/build.js'
       - 'package.json'
       - 'package-lock.json'

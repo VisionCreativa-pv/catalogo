@@ -5,6 +5,9 @@
 import {
     obtenerConfiguracionPlayera
 } from '../motor/playeras.js';
+import {
+    obtenerRutaImagen
+} from '../catalogo.js';
 
 const PLAYERA_FRENTE = './hero/playeras/playera-frente.png';
 const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.png';
@@ -213,17 +216,7 @@ function obtenerRutaDiseño(
 
     }
 
-    return (
-        './diseños/' +
-        encodeURIComponent(
-            categoria.carpeta
-        ) +
-        '/' +
-        encodeURIComponent(
-            imagen.archivo
-        )
-    );
-
+    return obtenerRutaImagen(categoria, imagen);
 }
 
 

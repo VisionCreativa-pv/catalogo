@@ -5,6 +5,7 @@
 ========================================================= */
 
 import { crearHeader } from './header.js';
+import { obtenerRutaImagen } from '../catalogo.js';
 
 const PLAYERA_FRENTE = './hero/playeras/playera-frente.png';
 const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.png';
@@ -284,16 +285,6 @@ function encontrarProducto(referencia) {
 /* =========================================================
    RUTA DE IMAGEN
 ========================================================= */
-
-function obtenerRutaImagen(categoria, imagen) {
-    return (
-        './diseños/' +
-        encodeURIComponent(categoria.carpeta) +
-        '/' +
-        encodeURIComponent(imagen.archivo)
-    );
-}
-
 
 /* =========================================================
    IMAGEN PRINCIPAL

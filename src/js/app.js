@@ -5,7 +5,8 @@
 
 import {
     cargarCatalogo,
-    cargarConfiguracion
+    cargarConfiguracion,
+    obtenerRutaImagen
 } from './catalogo.js';
 
 import {
@@ -26,6 +27,10 @@ import {
 import { obtenerColoresPorGenero } from './motor/colores.js';
 
 let tallasConfiguradasCache = null;
+
+function optimizarRutaDiseno(ruta) {
+    return String(ruta || '').replace(/\.png(?=([?#]|$))/i, '.webp');
+}
 
 async function cargarTallasConfiguradas() {
     if (tallasConfiguradasCache) return tallasConfiguradasCache;
@@ -379,7 +384,7 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
     };
 
     if (imagenEstampado) {
-        imagenEstampado.src = producto.printImage || '';
+        imagenEstampado.src = optimizarRutaDiseno(producto.printImage);
         imagenEstampado.hidden = !producto.printImage;
         imagenEstampado.classList.toggle('print-top', producto.printPosition === 'top');
         imagenEstampado.classList.toggle('print-center', producto.printPosition !== 'top');
@@ -453,7 +458,7 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
     const imagenesGaleria = Array.isArray(producto.galleryImages) ? producto.galleryImages : [];
     const vistaFrente = imagenesGaleria.find(imagen => imagen.vista === 'front') || {
         vista: 'front',
-        url: producto.printImage || '',
+        url: optimizarRutaDiseno(producto.printImage),
         baseImage: producto.baseImage || './hero/playeras/playera-frente.png',
         posicion: producto.printPosition || 'center',
         necesitaContraste: producto.printNeedsContrast === true
@@ -470,7 +475,7 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
             imagenBaseOriginal = imagenBase.src;
         }
         if (imagenEstampado) {
-            imagenEstampado.src = imagen.url || '';
+            imagenEstampado.src = optimizarRutaDiseno(imagen.url);
             imagenEstampado.hidden = !imagen.url;
             imagenEstampado.classList.toggle('print-top', imagen.posicion === 'top');
             imagenEstampado.classList.toggle('print-center', imagen.posicion !== 'top');
@@ -859,7 +864,7 @@ function inicializarPanelComercial() {
         tintShirtPreview(base, item.color?.hex);
         const print = document.createElement('img');
         print.className = `commerce-shirt-print ${item.printPosition === 'top' ? 'is-top' : 'is-center'} ${item.printView === 'back' ? 'is-back' : ''} ${item.contrast || item.printNeedsContrast ? 'needs-contrast' : ''}`;
-        print.src = item.printImage || item.image || '';
+        print.src = optimizarRutaDiseno(item.printImage || item.image);
         print.alt = '';
         print.loading = 'lazy';
         preview.append(base, print);
@@ -1230,10 +1235,7 @@ async function iniciarApp() {
                 ----------------------------------------- */
 
                 const printImage = imagen
-                    ? './diseños/' +
-                      encodeURIComponent(categoria.carpeta) +
-                      '/' +
-                      encodeURIComponent(imagen.archivo)
+                    ? obtenerRutaImagen(categoria, imagen)
                     : '';
 
 
@@ -1292,7 +1294,7 @@ async function iniciarApp() {
 
                     galleryImages: (Array.isArray(producto.imagenes) ? producto.imagenes : []).map(imagen => ({
                         ...imagen,
-                        url: `./diseños/${encodeURIComponent(categoria.carpeta)}/${encodeURIComponent(imagen.archivo)}`,
+                        url: obtenerRutaImagen(categoria, imagen),
                         baseImage: imagen.vista === 'back'
                             ? './hero/playeras/playera-espalda.png'
                             : './hero/playeras/playera-frente.png',
