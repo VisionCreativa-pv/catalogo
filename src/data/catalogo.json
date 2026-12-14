@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 255,
-  "generado": "2026-12-14T22:42:49.120Z",
+  "folioSiguiente": 259,
+  "generado": "2026-12-14T22:58:43.710Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2328,6 +2328,74 @@
           "imagenes": [
             {
               "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-27.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0215,
+              "porcentajeColorido": 0.692
+            }
+          ]
+        },
+        {
+          "numero": "0255",
+          "sku": "RBDE0255",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-28.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0663,
+              "porcentajeColorido": 0.59
+            }
+          ]
+        },
+        {
+          "numero": "0256",
+          "sku": "GGGG0256",
+          "imagenes": [
+            {
+              "archivo": "g1.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0223,
+              "porcentajeColorido": 0.5438
+            }
+          ]
+        },
+        {
+          "numero": "0257",
+          "sku": "GGGG0257",
+          "imagenes": [
+            {
+              "archivo": "g2.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0663,
+              "porcentajeColorido": 0.59
+            }
+          ]
+        },
+        {
+          "numero": "0258",
+          "sku": "GGGG0258",
+          "imagenes": [
+            {
+              "archivo": "g3.png",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
