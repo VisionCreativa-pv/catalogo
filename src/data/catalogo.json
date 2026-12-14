@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 259,
-  "generado": "2026-12-14T22:58:43.710Z",
+  "folioSiguiente": 263,
+  "generado": "2026-12-14T23:35:37.201Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2404,6 +2404,74 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0215,
               "porcentajeColorido": 0.692
+            }
+          ]
+        },
+        {
+          "numero": "0259",
+          "sku": "GGGG0259",
+          "imagenes": [
+            {
+              "archivo": "g4.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.04,
+              "porcentajeColorido": 0.6851
+            }
+          ]
+        },
+        {
+          "numero": "0260",
+          "sku": "GGGG0260",
+          "imagenes": [
+            {
+              "archivo": "g5.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0423,
+              "porcentajeColorido": 0.5834
+            }
+          ]
+        },
+        {
+          "numero": "0261",
+          "sku": "GGGG0261",
+          "imagenes": [
+            {
+              "archivo": "g6.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1067,
+              "porcentajeColorido": 0.4714
+            }
+          ]
+        },
+        {
+          "numero": "0262",
+          "sku": "GGGG0262",
+          "imagenes": [
+            {
+              "archivo": "g7.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1132,
+              "porcentajeColorido": 0.4235
             }
           ]
         }
