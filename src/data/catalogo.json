@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 203,
-  "generado": "2026-12-14T21:05:20.130Z",
+  "folioSiguiente": 206,
+  "generado": "2026-12-14T21:29:28.873Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2031,6 +2031,57 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0049,
               "porcentajeColorido": 0.8171
+            }
+          ]
+        },
+        {
+          "numero": "0203",
+          "sku": "NODO0203",
+          "imagenes": [
+            {
+              "archivo": "7.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0111,
+              "porcentajeColorido": 0.7559
+            }
+          ]
+        },
+        {
+          "numero": "0204",
+          "sku": "ONOS0204",
+          "imagenes": [
+            {
+              "archivo": "8.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0261,
+              "porcentajeColorido": 0.7634
+            }
+          ]
+        },
+        {
+          "numero": "0205",
+          "sku": "SONI0205",
+          "imagenes": [
+            {
+              "archivo": "9.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0357,
+              "porcentajeColorido": 0.7221
             }
           ]
         }
