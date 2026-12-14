@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 226,
-  "generado": "2026-12-14T21:46:34.807Z",
+  "folioSiguiente": 243,
+  "generado": "2026-12-14T21:56:54.818Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2422,6 +2422,295 @@
               "necesitaContraste": false,
               "porcentajeClaro": 0.0445,
               "porcentajeColorido": 0.8593
+            }
+          ]
+        },
+        {
+          "numero": "0226",
+          "sku": "SODO0226",
+          "imagenes": [
+            {
+              "archivo": "45.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0535,
+              "porcentajeColorido": 0.8016
+            }
+          ]
+        },
+        {
+          "numero": "0227",
+          "sku": "ENON0227",
+          "imagenes": [
+            {
+              "archivo": "624.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0394,
+              "porcentajeColorido": 0.5546
+            }
+          ]
+        },
+        {
+          "numero": "0228",
+          "sku": "TSWA0228",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-1.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0555,
+              "porcentajeColorido": 0.7167
+            }
+          ]
+        },
+        {
+          "numero": "0229",
+          "sku": "UIWT0229",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-10.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0499,
+              "porcentajeColorido": 0.7176
+            }
+          ]
+        },
+        {
+          "numero": "0230",
+          "sku": "SWWS0230",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-11.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0365,
+              "porcentajeColorido": 0.716
+            }
+          ]
+        },
+        {
+          "numero": "0231",
+          "sku": "WBSS0231",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-12.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0453,
+              "porcentajeColorido": 0.7017
+            }
+          ]
+        },
+        {
+          "numero": "0232",
+          "sku": "AECA0232",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-13.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0579,
+              "porcentajeColorido": 0.7026
+            }
+          ]
+        },
+        {
+          "numero": "0233",
+          "sku": "DSEI0233",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-14.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0357,
+              "porcentajeColorido": 0.7317
+            }
+          ]
+        },
+        {
+          "numero": "0234",
+          "sku": "WAWS0234",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-15.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.025,
+              "porcentajeColorido": 0.7455
+            }
+          ]
+        },
+        {
+          "numero": "0235",
+          "sku": "IWUI0235",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-2.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0349,
+              "porcentajeColorido": 0.6031
+            }
+          ]
+        },
+        {
+          "numero": "0236",
+          "sku": "EWDR0236",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-3.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0353,
+              "porcentajeColorido": 0.7397
+            }
+          ]
+        },
+        {
+          "numero": "0237",
+          "sku": "DSSD0237",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-4.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0592,
+              "porcentajeColorido": 0.7064
+            }
+          ]
+        },
+        {
+          "numero": "0238",
+          "sku": "WMTD0238",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-5.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0451,
+              "porcentajeColorido": 0.5654
+            }
+          ]
+        },
+        {
+          "numero": "0239",
+          "sku": "WPPW0239",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-6.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0312,
+              "porcentajeColorido": 0.5734
+            }
+          ]
+        },
+        {
+          "numero": "0240",
+          "sku": "IILH0240",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-7.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0436,
+              "porcentajeColorido": 0.5954
+            }
+          ]
+        },
+        {
+          "numero": "0241",
+          "sku": "PMEU0241",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-8.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0275,
+              "porcentajeColorido": 0.6556
+            }
+          ]
+        },
+        {
+          "numero": "0242",
+          "sku": "SWRI0242",
+          "imagenes": [
+            {
+              "archivo": "bsd-www-misrecursosdigitales-com-whatsapp-3318751064-9.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.044,
+              "porcentajeColorido": 0.5892
             }
           ]
         }
