@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 181,
-  "generado": "2026-11-11T00:20:27.074Z",
+  "folioSiguiente": 187,
+  "generado": "2026-12-14T20:43:20.218Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -1657,6 +1657,108 @@
               "necesitaContraste": true,
               "porcentajeClaro": 0.3912,
               "porcentajeColorido": 0.4145
+            }
+          ]
+        },
+        {
+          "numero": "0181",
+          "sku": "NOSI0181",
+          "imagenes": [
+            {
+              "archivo": "1.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0172,
+              "porcentajeColorido": 0.8347
+            }
+          ]
+        },
+        {
+          "numero": "0182",
+          "sku": "OSON0182",
+          "imagenes": [
+            {
+              "archivo": "2.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.001,
+              "porcentajeColorido": 0.9865
+            }
+          ]
+        },
+        {
+          "numero": "0183",
+          "sku": "DENE0183",
+          "imagenes": [
+            {
+              "archivo": "3.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0392,
+              "porcentajeColorido": 0.6087
+            }
+          ]
+        },
+        {
+          "numero": "0184",
+          "sku": "ODOS0184",
+          "imagenes": [
+            {
+              "archivo": "4.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0504,
+              "porcentajeColorido": 0.5731
+            }
+          ]
+        },
+        {
+          "numero": "0185",
+          "sku": "SESI0185",
+          "imagenes": [
+            {
+              "archivo": "5.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0055,
+              "porcentajeColorido": 0.8574
+            }
+          ]
+        },
+        {
+          "numero": "0186",
+          "sku": "INID0186",
+          "imagenes": [
+            {
+              "archivo": "6.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0286,
+              "porcentajeColorido": 0.7802
             }
           ]
         }
