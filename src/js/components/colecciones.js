@@ -3,7 +3,8 @@
 ========================================================= */
 
 import {
-    obtenerConfiguracionPlayera
+    obtenerConfiguracionPlayera,
+    obtenerMascaraPlayera
 } from '../motor/playeras.js';
 import {
     obtenerRutaImagen,
@@ -363,7 +364,7 @@ card.dataset.search = [
 
     miniShirt.style.setProperty(
         '--shirt-mask',
-        `url("${rutaPlayera}")`
+        obtenerMascaraPlayera(rutaPlayera)
     );
 
 

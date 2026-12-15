@@ -1,5 +1,6 @@
 ﻿import {
-  obtenerConfiguracionPlayera
+  obtenerConfiguracionPlayera,
+  obtenerMascaraPlayera
 } from '../motor/playeras.js';
 import {
   obtenerRutaImagen,
@@ -284,7 +285,7 @@ card.addEventListener(
 
   miniShirt.style.setProperty(
     '--shirt-mask',
-    `url("${configuracionPlayera.archivo}")`
+    obtenerMascaraPlayera(configuracionPlayera.archivo)
   );
 
 

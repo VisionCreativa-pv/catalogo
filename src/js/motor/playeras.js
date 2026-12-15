@@ -86,6 +86,14 @@ const ARCHIVOS_PLAYERA_REAL = {
 };
 
 
+export function obtenerMascaraPlayera(archivo) {
+  const rutaAbsoluta =
+    new URL(archivo, document.baseURI).href;
+
+  return `url("${rutaAbsoluta}")`;
+}
+
+
 /*
 ==========================================================
 OBTENER REGLAS DEL TEMA

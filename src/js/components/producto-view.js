@@ -10,7 +10,10 @@ import {
     obtenerColorPlayeraContrasteBlanco,
     productoNecesitaContrasteBlanco
 } from '../catalogo.js';
-import { obtenerConfiguracionPlayera } from '../motor/playeras.js';
+import {
+    obtenerConfiguracionPlayera,
+    obtenerMascaraPlayera
+} from '../motor/playeras.js';
 
 const PLAYERA_FRENTE = './hero/playeras/playera-frente.webp';
 const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.webp';
@@ -469,7 +472,7 @@ function renderizarProducto(producto, categoria, indiceVista = 0) {
         if (configuracionPlayera.tinte) {
             playera.style.setProperty('--shirt-tint', configuracionPlayera.tinte);
         }
-        playera.style.setProperty('--shirt-mask', `url("${basePlayera}")`);
+        playera.style.setProperty('--shirt-mask', obtenerMascaraPlayera(basePlayera));
     }
 }
 
