@@ -2381,7 +2381,7 @@
 /* En laptops, agranda la playera sin ampliar el estampado. */
 @media (min-width:700px) and (max-width:1920px) and (any-pointer:fine) {
     #homeProductDetails .details-visual {
-        min-height:430px;
+        min-height:470px;
     }
 
     #homeProductDetails .details-shirt {
