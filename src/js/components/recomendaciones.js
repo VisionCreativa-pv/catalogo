@@ -350,10 +350,7 @@ print.className =
    * que deben permanecer sobre blanco.
    */
 
-  if (
-    contrasteSobreBlanco &&
-    configuracionPlayera.color === 'blanco'
-  ) {
+  if (contrasteSobreBlanco) {
 
     print.classList.add(
       'contraste-blanco'

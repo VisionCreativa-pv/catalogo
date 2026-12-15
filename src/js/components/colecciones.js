@@ -429,15 +429,12 @@ card.dataset.search = [
      */
 
     const contrasteSobreBlanco =
-        playeraPortada.color === 'blanco' &&
-        (
         imagen?.estampadoClaro === true ||
         imagen?.necesitaContraste === true ||
         producto.necesitaContraste === true ||
         productoNecesitaContrasteBlanco(
             producto,
             configuracionActual
-        )
         );
 
     if(contrasteSobreBlanco){

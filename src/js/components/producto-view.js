@@ -370,9 +370,9 @@ function renderizarProducto(producto, categoria, indiceVista = 0) {
         });
 
     const claseContraste =
-        contrasteSobreBlanco && configuracionPlayera.color === 'blanco'
-        ? 'contraste-blanco'
-        : '';
+        contrasteSobreBlanco
+            ? 'contraste-blanco'
+            : '';
 
     const nombreImagen = escaparHTML(
         producto?.nombre ||

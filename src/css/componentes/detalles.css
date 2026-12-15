@@ -2378,21 +2378,15 @@
     }
 }
 
-/* Amplía el mockup dentro del visor existente, sin cambiar el tamaño del contenedor. */
-@media (min-width:1025px) {
+/* Amplía el mockup en ventanas de laptop sin cambiar el contenedor. */
+@media (min-width:700px) and (max-width:1920px) and (any-pointer:fine) {
     #homeProductDetails .details-shirt {
-        width:min(90%, 340px);
+        width:min(92%, 380px);
     }
-}
 
-@media (max-width:1024px) {
-    #homeProductDetails .details-shirt {
-        width:min(98%, 370px);
+    #homeProductDetails .details-shirt-print {
+        width:48%;
+        height:48%;
+        left:26%;
     }
-}
-
-#homeProductDetails .details-shirt-print {
-    width:46%;
-    height:46%;
-    left:27%;
 }
