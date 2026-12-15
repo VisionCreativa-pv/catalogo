@@ -134,12 +134,20 @@ function obtenerFondoAleatorio(){
 }
 
 
-function obtenerPlayeraPortada(imagen, fondoTarjeta) {
+function obtenerPlayeraPortada(imagen, fondoTarjeta, indice, producto) {
     const tema = configuracionActual?.temas?.[configuracionActual?.home?.tema || 'default'];
     return obtenerConfiguracionPlayera({
         configuracion: configuracionActual,
-        estampadoClaro: imagen?.estampadoClaro === true,
+        estampadoClaro:
+            imagen?.estampadoClaro === true ||
+            imagen?.necesitaContraste === true ||
+            producto?.necesitaContraste === true ||
+            productoNecesitaContrasteBlanco(
+                producto,
+                configuracionActual
+            ),
         fondoTarjeta,
+        indice,
         vista: imagen?.vista === 'back' ? 'back' : 'front',
         presentacion: {
             playeraColor: tema?.playeras?.colorEnPortada === true
@@ -327,7 +335,8 @@ function productoNecesitaContrasteBlanco(
 
 function crearTarjeta(
     categoria,
-    producto
+    producto,
+    indice
 ){
 
     const imagen =
@@ -388,13 +397,20 @@ card.dataset.search = [
             'div'
         );
 
-    const playeraPortada = obtenerPlayeraPortada(imagen, fondoTarjeta);
+    const playeraPortada = obtenerPlayeraPortada(imagen, fondoTarjeta, indice, producto);
     const rutaPlayera = imagen.vista === 'back'
         ? PLAYERA_ESPALDA
         : PLAYERA_FRENTE;
 
     miniShirt.className =
         `home-mini-shirt shirt-${playeraPortada.color}`;
+
+    if (playeraPortada.tinte) {
+        miniShirt.style.setProperty(
+            '--shirt-tint',
+            playeraPortada.tinte
+        );
+    }
 
     miniShirt.style.setProperty(
         '--shirt-mask',
@@ -469,10 +485,15 @@ card.dataset.search = [
      */
 
     const contrasteSobreBlanco =
+        playeraPortada.color === 'blanco' &&
+        (
+        imagen?.estampadoClaro === true ||
+        imagen?.necesitaContraste === true ||
         producto.necesitaContraste === true ||
         productoNecesitaContrasteBlanco(
             producto,
             configuracionActual
+        )
         );
 
     if(contrasteSobreBlanco){
@@ -695,12 +716,13 @@ function crearBloqueCategoria(
     productos
         .slice(0,8)
         .forEach(
-            producto => {
+        (producto, indice) => {
 
                 const card =
                     crearTarjeta(
                         categoria,
-                        producto
+                    producto,
+                    indice
                     );
 
 
@@ -1017,12 +1039,13 @@ function mostrarCategoriaCompleta(
 
 
     productos.forEach(
-        producto => {
+        (producto, indice) => {
 
             const card =
                 crearTarjeta(
                     categoria,
-                    producto
+                    producto,
+                    indice
                 );
 
 

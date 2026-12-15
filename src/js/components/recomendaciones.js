@@ -117,6 +117,17 @@ function productoNecesitaContrasteBlanco(
   configuracion
 ) {
 
+  if (
+    producto?.necesitaContraste === true ||
+    producto?.imagenes?.some(
+      imagen =>
+        imagen?.estampadoClaro === true ||
+        imagen?.necesitaContraste === true
+    )
+  ) {
+    return true;
+  }
+
   const lista =
     configuracion
       ?.home
@@ -212,6 +223,9 @@ function crearCardRecomendacion(
   ===================================================== */
 
   const contrasteSobreBlanco =
+    producto?.necesitaContraste === true ||
+    imagen?.estampadoClaro === true ||
+    imagen?.necesitaContraste === true ||
     productoNecesitaContrasteBlanco(
       producto,
       configuracion
@@ -228,9 +242,11 @@ function crearCardRecomendacion(
       configuracion,
 
       estampadoClaro:
-        imagen.estampadoClaro === true,
+        contrasteSobreBlanco,
 
       fondoTarjeta,
+
+      indice,
 
       presentacion: {
         playeraColor: temaActivo?.playeras?.colorEnPortada === true
@@ -310,6 +326,13 @@ card.addEventListener(
 
   miniShirt.className =
     `home-mini-shirt shirt-${configuracionPlayera.color}`;
+
+  if (configuracionPlayera.tinte) {
+    miniShirt.style.setProperty(
+      '--shirt-tint',
+      configuracionPlayera.tinte
+    );
+  }
 
 
   /*
@@ -391,7 +414,10 @@ print.className =
    * que deben permanecer sobre blanco.
    */
 
-  if (contrasteSobreBlanco) {
+  if (
+    contrasteSobreBlanco &&
+    configuracionPlayera.color === 'blanco'
+  ) {
 
     print.classList.add(
       'contraste-blanco'

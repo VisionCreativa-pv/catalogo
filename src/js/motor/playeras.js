@@ -32,11 +32,13 @@ const REGLAS_DEFAULT = {
   playeras: {
 
     normal: [
-      'blanco'
+      'rosa',
+      'blanco',
+      'azul'
     ],
 
     estampadoClaro: [
-      'rosa',
+      'negro',
       'azul'
     ]
 
@@ -145,8 +147,7 @@ function colorEsCompatible(
 
   }
 
-
-  return playera !== fondo;
+  return !fondo.startsWith('#') || playera !== fondo;
 
 }
 
@@ -163,7 +164,9 @@ function obtenerColorPlayeraTema({
 
   estampadoClaro = false,
 
-  fondoTarjeta = ''
+  fondoTarjeta = '',
+
+  indice = 0
 
 } = {}) {
 
@@ -175,9 +178,12 @@ function obtenerColorPlayeraTema({
 
   const grupo =
     estampadoClaro
-
-      ? reglas?.playeras?.estampadoClaro
-
+      ? (
+        Array.isArray(reglas?.playeras?.contraste) &&
+        reglas.playeras.contraste.length
+          ? reglas.playeras.contraste
+          : reglas?.playeras?.estampadoClaro
+      )
       : reglas?.playeras?.normal;
 
 
@@ -201,15 +207,27 @@ function obtenerColorPlayeraTema({
           .normal;
 
 
-  const color =
-    candidatos.find(
+  const compatibles =
+    candidatos.filter(
       candidato =>
         colorEsCompatible(
           candidato,
           fondoTarjeta
         )
-    ) ||
-    candidatos[0];
+    );
+
+  const opciones =
+    compatibles.length
+      ? compatibles
+      : candidatos;
+
+  const indiceNormalizado =
+    Number.isInteger(indice) && indice >= 0
+      ? indice
+      : 0;
+
+  const color =
+    opciones[indiceNormalizado % opciones.length];
 
 
   return String(
@@ -255,7 +273,9 @@ export function obtenerConfiguracionPlayera({
 
   vista = 'front',
 
-  presentacion = null
+  presentacion = null,
+
+  indice = 0
 
 } = {}) {
 
@@ -292,7 +312,15 @@ export function obtenerConfiguracionPlayera({
   --------------------------------------------------------
   */
 
-  if (!playeraColor) {
+  const coloresContraste =
+    reglasDeContraste(configuracion);
+
+  const usarColorContraste =
+    estampadoClaro &&
+    Array.isArray(coloresContraste) &&
+    coloresContraste.length > 0;
+
+  if (!playeraColor && !usarColorContraste) {
 
     return {
 
@@ -326,14 +354,34 @@ export function obtenerConfiguracionPlayera({
 
       estampadoClaro,
 
-      fondoTarjeta
+      fondoTarjeta,
+
+      indice
 
     });
+
+  const colorNormalizado =
+    color.trim().toLowerCase();
+
+  const tintesBase = {
+      blanco: 'transparent',
+      rosa: '#f39bc5',
+      azul: '#86c8f2'
+    };
+
+  const tinte =
+    tintesBase[colorNormalizado] ||
+    configuracion?.colores?.[colorNormalizado] ||
+    (/^#[0-9a-f]{3,8}$/i.test(colorNormalizado)
+      ? colorNormalizado
+      : null);
 
 
   return {
 
     color,
+
+    tinte,
 
     archivo,
 
@@ -342,4 +390,14 @@ export function obtenerConfiguracionPlayera({
 
   };
 
+}
+
+
+function reglasDeContraste(configuracion) {
+  const playeras =
+    obtenerReglasTema(configuracion)?.playeras;
+
+  return Array.isArray(playeras?.contraste) && playeras.contraste.length
+    ? playeras.contraste
+    : playeras?.estampadoClaro;
 }

@@ -6,6 +6,7 @@
 
 import { crearHeader } from './header.js';
 import { obtenerRutaImagen } from '../catalogo.js';
+import { obtenerConfiguracionPlayera } from '../motor/playeras.js';
 
 const PLAYERA_FRENTE = './hero/playeras/playera-frente.png';
 const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.png';
@@ -380,13 +381,28 @@ function renderizarProducto(producto, categoria, indiceVista = 0) {
 
     const urlImagen = imagen?.url || '';
 
-    /* CONTRASTE BLANCO */
     const configuracion = obtenerConfiguracion();
 
     const contrasteSobreBlanco =
+        imagen?.estampadoClaro === true ||
+        imagen?.necesitaContraste === true ||
         productoNecesitaContrasteBlanco(producto, configuracion);
 
-    const claseContraste = contrasteSobreBlanco
+    const temaActivo =
+        configuracion?.temas?.[configuracion?.home?.tema || 'default'];
+
+    const configuracionPlayera =
+        obtenerConfiguracionPlayera({
+            configuracion,
+            estampadoClaro: contrasteSobreBlanco,
+            vista: esEspalda ? 'back' : 'front',
+            presentacion: {
+                playeraColor: temaActivo?.playeras?.colorEnPortada === true
+            }
+        });
+
+    const claseContraste =
+        contrasteSobreBlanco && configuracionPlayera.color === 'blanco'
         ? 'contraste-blanco'
         : '';
 
@@ -474,6 +490,14 @@ function renderizarProducto(producto, categoria, indiceVista = 0) {
 
         </div>
     `;
+
+    const playera = content.querySelector('.producto-view-shirt');
+    if (playera) {
+        if (configuracionPlayera.tinte) {
+            playera.style.setProperty('--shirt-tint', configuracionPlayera.tinte);
+        }
+        playera.style.setProperty('--shirt-mask', `url("${basePlayera}")`);
+    }
 }
 
 

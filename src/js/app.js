@@ -24,7 +24,10 @@ import {
     inicializarProductoView
 } from './components/producto-view.js';
 
-import { obtenerColoresPorGenero } from './motor/colores.js';
+import {
+    obtenerColores,
+    obtenerColoresPorGenero
+} from './motor/colores.js';
 
 let tallasConfiguradasCache = null;
 
@@ -1096,11 +1099,26 @@ async function iniciarApp() {
 
         const [
             catalogo,
-            configuracion
+            configuracion,
+            coloresPlayera
         ] = await Promise.all([
             cargarCatalogo(),
-            cargarConfiguracion()
+            cargarConfiguracion(),
+            obtenerColores().catch(error => {
+                console.warn(
+                    'No se pudo cargar la paleta de colores para las playeras.',
+                    error
+                );
+                return [];
+            })
         ]);
+
+        configuracion.colores = {
+            ...Object.fromEntries(
+                coloresPlayera.map(color => [color.id, color.hex])
+            ),
+            ...configuracion.colores
+        };
 
 
         /* -------------------------------------------------

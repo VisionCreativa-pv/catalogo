@@ -49,12 +49,18 @@
     "default": {
 
       "playeras": {
-        "colorEnPortada": false,
+        "colorEnPortada": true,
         "normal": [
-          "blanco"
+          "rosa",
+          "blanco",
+          "azul"
         ],
         "estampadoClaro": [
-          "rosa",
+          "negro",
+          "azul"
+        ],
+        "contraste": [
+          "negro",
           "azul"
         ]
       },

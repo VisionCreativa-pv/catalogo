@@ -498,6 +498,18 @@
     isolation: isolate;
 }
 
+.producto-view-shirt::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    background: var(--shirt-tint, transparent);
+    -webkit-mask: var(--shirt-mask) center / contain no-repeat;
+    mask: var(--shirt-mask) center / contain no-repeat;
+    mix-blend-mode: multiply;
+}
+
 
 /* Imagen base de la playera */
 
