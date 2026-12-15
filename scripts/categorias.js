@@ -18,8 +18,11 @@ export function obtenerPrefijoCategoria(nombreCategoria) {
 export function obtenerCategoriasIgnoradas(configuracion) {
     const listas = [
         configuracion?.categoriasIgnoradas,
+        configuracion?.categoriasOcultas,
         configuracion?.categorias?.ignoradas,
+        configuracion?.categorias?.ocultas,
         configuracion?.home?.categorias?.ignoradas,
+        configuracion?.home?.categorias?.ocultas,
         configuracion?.ignorarCategorias
     ];
 

@@ -2,7 +2,7 @@ export function crearHeader() {
 
     const configuracion = window.configuracion || {};
     const tema = configuracion?.home?.tema || 'default';
-    const logo = configuracion?.temas?.[tema]?.logo || configuracion?.marca?.logo || 'hero/logo.png';
+    const logo = configuracion?.temas?.[tema]?.logo || configuracion?.marca?.logo || 'hero/logo.webp';
     const rutaLogo = `./${String(logo).replace(/^\.\//, '')}`;
 
     const header = document.createElement('header');

@@ -5,10 +5,13 @@
 ========================================================= */
 
 import { crearHeader } from './header.js';
-import { obtenerRutaImagen } from '../catalogo.js';
+import {
+    obtenerRutaImagen,
+    productoNecesitaContrasteBlanco
+} from '../catalogo.js';
 
-const PLAYERA_FRENTE = './hero/playeras/playera-frente.png';
-const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.png';
+const PLAYERA_FRENTE = './hero/playeras/playera-frente.webp';
+const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.webp';
 
 let productoActual = null;
 let vistaInicializada = false;
@@ -318,36 +321,6 @@ function obtenerImagenPrincipal(categoria, producto) {
    CONTRASTE BLANCO
    Replica la lógica utilizada en las colecciones
 ========================================================= */
-
-function productoNecesitaContrasteBlanco(producto, configuracion) {
-    const listaContraste =
-        configuracion?.home?.recomendaciones?.contrasteBlanco;
-
-    if (producto?.necesitaContraste === true) {
-        return true;
-    }
-
-    if (!Array.isArray(listaContraste)) {
-        return false;
-    }
-
-    const skuProducto = String(producto?.sku || '')
-        .trim()
-        .toUpperCase();
-
-    const numeroProducto = String(producto?.numero || '')
-        .trim()
-        .toUpperCase();
-
-    return listaContraste.some(item => {
-        const valor = String(item || '')
-            .trim()
-            .toUpperCase();
-
-        return valor === skuProducto || valor === numeroProducto;
-    });
-}
-
 
 /* =========================================================
    RENDERIZAR MOCKUP

@@ -6,7 +6,8 @@
 import {
     cargarCatalogo,
     cargarConfiguracion,
-    obtenerRutaImagen
+    obtenerRutaImagen,
+    productoNecesitaContrasteBlanco
 } from './catalogo.js';
 
 import {
@@ -32,7 +33,7 @@ import {
 let tallasConfiguradasCache = null;
 
 function optimizarRutaDiseno(ruta) {
-    return String(ruta || '').replace(/\.png(?=([?#]|$))/i, '.webp');
+    return String(ruta || '').replace(/\.webp(?=([?#]|$))/i, '.webp');
 }
 
 async function cargarTallasConfiguradas() {
@@ -240,7 +241,6 @@ function inicializarBusqueda(catalogo, configuracion) {
             cerrarBusqueda();
             return;
         }
-        renderizarColecciones(catalogo, configuracion);
         panel.hidden = false;
         home.classList.add('search-active');
         toggleButton.setAttribute('aria-expanded', 'true');
@@ -348,7 +348,7 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
     if (imagenBase) {
         imagenBase.src =
             producto.baseImage ||
-            './hero/playeras/playera-frente.png';
+            './hero/playeras/playera-frente.webp';
     }
 
     let imagenBaseOriginal = imagenBase?.src || '';
@@ -462,7 +462,7 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
     const vistaFrente = imagenesGaleria.find(imagen => imagen.vista === 'front') || {
         vista: 'front',
         url: optimizarRutaDiseno(producto.printImage),
-        baseImage: producto.baseImage || './hero/playeras/playera-frente.png',
+        baseImage: producto.baseImage || './hero/playeras/playera-frente.webp',
         posicion: producto.printPosition || 'center',
         necesitaContraste: producto.printNeedsContrast === true
     };
@@ -474,7 +474,7 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
         if (!imagen) return;
         const esEspalda = imagen.vista === 'back';
         if (imagenBase) {
-            imagenBase.src = imagen.baseImage || (esEspalda ? './hero/playeras/playera-espalda.png' : './hero/playeras/playera-frente.png');
+            imagenBase.src = imagen.baseImage || (esEspalda ? './hero/playeras/playera-espalda.webp' : './hero/playeras/playera-frente.webp');
             imagenBaseOriginal = imagenBase.src;
         }
         if (imagenEstampado) {
@@ -861,7 +861,7 @@ function inicializarPanelComercial() {
         preview.className = 'commerce-shirt-preview';
         const base = document.createElement('img');
         base.className = 'commerce-shirt-base';
-        base.src = item.baseImage || './hero/playeras/playera-frente.png';
+        base.src = item.baseImage || './hero/playeras/playera-frente.webp';
         base.alt = '';
         base.loading = 'lazy';
         tintShirtPreview(base, item.color?.hex);
@@ -1263,8 +1263,8 @@ async function iniciarApp() {
 
                 const baseImage =
                     imagen?.vista === 'back'
-                        ? './hero/playeras/playera-espalda.png'
-                        : './hero/playeras/playera-frente.png';
+                        ? './hero/playeras/playera-espalda.webp'
+                        : './hero/playeras/playera-frente.webp';
 
 
                 /* -----------------------------------------
@@ -1300,22 +1300,16 @@ async function iniciarApp() {
                     printPosition: imagen?.posicion === 'top' ? 'top' : 'center',
                     printView: imagen?.vista === 'back' ? 'back' : 'front',
                     printNeedsContrast: producto.necesitaContraste === true ||
-                        imagen?.necesitaContraste === true ||
-                        imagen?.estampadoClaro === true ||
-                        (Array.isArray(configuracion?.home?.recomendaciones?.contrasteBlanco)
-                            ? configuracion.home.recomendaciones.contrasteBlanco
-                            : []).some(item =>
-                            [producto.sku, producto.numero].some(valor =>
-                                String(valor || '').trim().toUpperCase() === String(item || '').trim().toUpperCase()
-                            )
-                        ),
+                    imagen?.necesitaContraste === true ||
+                    imagen?.estampadoClaro === true ||
+                    productoNecesitaContrasteBlanco(producto, configuracion),
 
                     galleryImages: (Array.isArray(producto.imagenes) ? producto.imagenes : []).map(imagen => ({
                         ...imagen,
                         url: obtenerRutaImagen(categoria, imagen),
                         baseImage: imagen.vista === 'back'
-                            ? './hero/playeras/playera-espalda.png'
-                            : './hero/playeras/playera-frente.png',
+                            ? './hero/playeras/playera-espalda.webp'
+                            : './hero/playeras/playera-frente.webp',
                         necesitaContraste: imagen.necesitaContraste === true || imagen.estampadoClaro === true
                     })),
 

@@ -1,14 +1,19 @@
 {
   "marca": {
     "nombre": "Visión Creativa",
-    "logo": "hero/logo.png"
+    "logo": "hero/logo.webp"
   },
 
   "categoriasIgnoradas": ["san judas","DIA DE MUERTOS","HALLOWEEN"],
+  "categoriasOcultas": [],
   "mostrarPestanaTodos": true,
 
   "home": {
     "tema": "default",
+    "coleccionDelMes": {
+      "mostrar": true,
+      "titulo": "Colección del mes"
+    },
 
     "hero": {
       "kicker": "NUEVOS LANZAMIENTOS",
@@ -16,11 +21,12 @@
       "tituloAcento": "TU ESTILO",
       "frase": "CADA DÍA",
       "descripcion": "Explora lo último en moda y estilo de vida",
-      "imagen": "hero/personaje.png",
+      "imagen": "hero/personaje.webp",
       "imagenAlt": "Modelo Visión Creativa"
     },
 
     "recomendaciones": {
+      "mostrar": true,
       "titulo": "Recomendaciones del mes",
       "categoria": "NAVIDAD",
 
@@ -86,7 +92,7 @@
     },
 
     "halloween": {
-      "logo": "hero/Logo Hw.png",
+      "logo": "hero/Logo Hw.webp",
       "playeras": {
         "colorEnPortada": true,
         "normal": ["blanco", "naranja", "negro"],
@@ -111,13 +117,13 @@
         "intervaloFondoMs": 4000
       },
       "busqueda": {
-        "imagenSinResultados": "hero/playeras/hwsearch.png"
+        "imagenSinResultados": "hero/playeras/hwsearch.webp"
       }
     },
     "sanjudas": {
-      "logo": "hero/logosjudas.png",
+      "logo": "hero/logosjudas.webp",
       "busqueda": {
-        "imagenSinResultados": "hero/playeras/sjudassearch.png"
+        "imagenSinResultados": "hero/playeras/sjudassearch.webp"
       },
       "playeras": {
         "colorEnPortada": true,

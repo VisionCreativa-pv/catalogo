@@ -2,7 +2,8 @@
   obtenerConfiguracionPlayera
 } from '../motor/playeras.js';
 import {
-  obtenerRutaImagen
+  obtenerRutaImagen,
+  productoNecesitaContrasteBlanco
 } from '../catalogo.js';
 import {
     abrirProducto
@@ -111,71 +112,6 @@ function obtenerClasePosicion(imagen) {
 /* =========================================================
    PRODUCTOS CON CONTRASTE SOBRE BLANCO
 ========================================================= */
-
-function productoNecesitaContrasteBlanco(
-  producto,
-  configuracion
-) {
-
-  if (
-    producto?.necesitaContraste === true ||
-    producto?.imagenes?.some(
-      imagen =>
-        imagen?.estampadoClaro === true ||
-        imagen?.necesitaContraste === true
-    )
-  ) {
-    return true;
-  }
-
-  const lista =
-    configuracion
-      ?.home
-      ?.recomendaciones
-      ?.contrasteBlanco;
-
-
-  if (
-    !Array.isArray(lista) ||
-    !lista.length
-  ) {
-    return false;
-  }
-
-
-  const sku =
-    String(
-      producto?.sku || ''
-    )
-      .trim()
-      .toUpperCase();
-
-
-  const numero =
-    String(
-      producto?.numero || ''
-    )
-      .trim()
-      .toUpperCase();
-
-
-  return lista.some(
-    item => {
-
-      const valor =
-        String(item || '')
-          .trim()
-          .toUpperCase();
-
-
-      return (
-        valor === sku ||
-        valor === numero
-      );
-    }
-  );
-}
-
 
 /* =========================================================
    CREAR CARD
@@ -522,6 +458,33 @@ export function renderizarRecomendaciones(
   catalogo,
   configuracion
 ) {
+
+  const seccion =
+    document.querySelector('#homeRecommendations');
+
+  const seccionVisible =
+    configuracion?.home?.recomendaciones?.mostrar !== false &&
+    configuracion?.home?.coleccionDelMes?.mostrar !== false;
+
+  if (seccion) {
+    seccion.hidden = !seccionVisible;
+    if (seccionVisible) {
+      const titulo = configuracion?.home?.coleccionDelMes?.titulo
+        || configuracion?.home?.recomendaciones?.titulo;
+      const tituloElemento = seccion.querySelector('.home-rec-title');
+      if (titulo && tituloElemento) {
+        tituloElemento.replaceChildren();
+        const estrella = document.createElement('span');
+        estrella.className = 'home-star';
+        estrella.textContent = '✦';
+        tituloElemento.append(estrella, document.createTextNode(` ${titulo}`));
+      }
+    }
+  }
+
+  if (!seccionVisible) {
+    return;
+  }
 
   const contenedor =
     document.querySelector(

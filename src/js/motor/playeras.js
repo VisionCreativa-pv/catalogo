@@ -56,10 +56,10 @@ ARCHIVOS DE PLAYERA
 const ARCHIVOS_PLAYERA = {
 
   frente:
-    './hero/playeras/playera-frente.png',
+    './hero/playeras/playera-frente.webp',
 
   espalda:
-    './hero/playeras/playera-espalda.png'
+    './hero/playeras/playera-espalda.webp'
 
 };
 
@@ -78,10 +78,10 @@ bajo una ruta como /catalogo/.
 const ARCHIVOS_PLAYERA_REAL = {
 
   frente:
-    './hero/playeras/playera-frente.png',
+    './hero/playeras/playera-frente.webp',
 
   espalda:
-    './hero/playeras/playera-espalda.png'
+    './hero/playeras/playera-espalda.webp'
 
 };
 

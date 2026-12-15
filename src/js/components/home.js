@@ -64,7 +64,7 @@
 
             <img
                 class="home-logo-image"
-                src="logo.png"
+                src="logo.webp"
                 alt="Visión Creativa"
             >
 
@@ -105,7 +105,7 @@
                 <div class="home-hero-pink"></div>
 
                 <img
-                    src="hero/personaje.png"
+                    src="hero/personaje.webp"
                     alt="Modelo Visión Creativa"
                 >
 

@@ -15,8 +15,11 @@ function normalizarTexto(valor) {
 function obtenerCategoriasIgnoradas(configuracion) {
     const listas = [
         configuracion?.categoriasIgnoradas,
+        configuracion?.categoriasOcultas,
         configuracion?.categorias?.ignoradas,
+        configuracion?.categorias?.ocultas,
         configuracion?.home?.categorias?.ignoradas,
+        configuracion?.home?.categorias?.ocultas,
         configuracion?.ignorarCategorias
     ];
 
@@ -233,12 +236,66 @@ export function seleccionarProductosAleatorios(
 }
 
 
+export function productoNecesitaContrasteBlanco(
+    producto,
+    configuracion
+) {
+    if (
+        producto?.necesitaContraste === true ||
+        producto?.imagenes?.some(
+            imagen =>
+                imagen?.estampadoClaro === true ||
+                imagen?.necesitaContraste === true
+        )
+    ) {
+        return true;
+    }
+
+    const lista =
+        configuracion
+            ?.home
+            ?.recomendaciones
+            ?.contrasteBlanco;
+
+    if (!Array.isArray(lista) || !lista.length) {
+        return false;
+    }
+
+    const valoresProducto = [
+        producto?.sku,
+        producto?.numero,
+        producto?.codigo,
+        producto?.id,
+        producto?.nombre,
+        producto?.name,
+        producto?.titulo
+    ]
+        .flatMap(valor => [valor, String(valor || '').trim().replace(/\.(png|webp)$/i, '')])
+        .map(normalizarTexto)
+        .filter(Boolean);
+
+    const imagenes = Array.isArray(producto?.imagenes)
+        ? producto.imagenes
+        : [];
+
+    imagenes.forEach(imagen => {
+        valoresProducto.push(normalizarTexto(imagen?.archivo));
+        valoresProducto.push(normalizarTexto(String(imagen?.archivo || '').replace(/\.(png|webp)$/i, '')));
+    });
+
+    return lista.some(item => {
+        const valor = normalizarTexto(String(item || '').trim().replace(/\.(png|webp)$/i, ''));
+        return Boolean(valor) && valoresProducto.includes(valor);
+    });
+}
+
+
 export function obtenerRutaImagen(
     categoria,
     imagen
 ) {
     const archivoOptimizado = String(imagen.archivo || '')
-        .replace(/\.png$/i, '.webp');
+        .replace(/\.webp$/i, '.webp');
 
     return (
         `./diseños/` +

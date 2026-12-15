@@ -6,11 +6,12 @@ import {
     obtenerConfiguracionPlayera
 } from '../motor/playeras.js';
 import {
-    obtenerRutaImagen
+    obtenerRutaImagen,
+    productoNecesitaContrasteBlanco
 } from '../catalogo.js';
 
-const PLAYERA_FRENTE = './hero/playeras/playera-frente.png';
-const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.png';
+const PLAYERA_FRENTE = './hero/playeras/playera-frente.webp';
+const PLAYERA_ESPALDA = './hero/playeras/playera-espalda.webp';
 
 let catalogoActual = null;
 let configuracionActual = null;
@@ -268,63 +269,6 @@ function aplicarPosicionEstampado(
         );
 
     }
-
-}
-
-
-/* =========================================================
-   PRODUCTOS CON CONTRASTE SOBRE BLANCO
-========================================================= */
-
-function productoNecesitaContrasteBlanco(
-    producto,
-    configuracion
-){
-
-    const lista =
-        configuracion
-            ?.home
-            ?.recomendaciones
-            ?.contrasteBlanco;
-
-    if(
-        !Array.isArray(lista) ||
-        !lista.length
-    ){
-
-        return false;
-
-    }
-
-    const sku =
-        String(
-            producto?.sku || ''
-        )
-        .trim()
-        .toUpperCase();
-
-    const numero =
-        String(
-            producto?.numero || ''
-        )
-        .trim()
-        .toUpperCase();
-
-    return lista.some(
-        item => {
-
-            const valor =
-                String(item || '')
-                    .trim()
-                    .toUpperCase();
-
-            return (
-                valor === sku ||
-                valor === numero
-            );
-
-        }
-    );
 
 }
 
@@ -819,8 +763,31 @@ function renderizarTodasLasCategorias(){
    MOSTRAR UNA CATEGORÍA
 ========================================================= */
 
+function desplazarASeccion(elemento) {
+    const home = document.querySelector('#catalogHome');
+
+    if (!home || !elemento) {
+        return;
+    }
+
+    const alturaHeader =
+        home.querySelector('.home-topbar')?.getBoundingClientRect().height || 0;
+    const top =
+        elemento.getBoundingClientRect().top -
+        home.getBoundingClientRect().top +
+        home.scrollTop -
+        alturaHeader -
+        12;
+
+    home.scrollTo({
+        top: Math.max(0, top),
+        behavior: 'smooth'
+    });
+}
+
 function mostrarCategoria(
-    nombre
+    nombre,
+    { desplazar = false } = {}
 ){
 
     const contenedor =
@@ -896,6 +863,10 @@ function mostrarCategoria(
     contenedor.appendChild(
         bloque
     );
+
+    if (desplazar) {
+        window.requestAnimationFrame(() => desplazarASeccion(bloque));
+    }
 
 }
 
@@ -1264,8 +1235,17 @@ function configurarCategorias(catalogo){
         boton.append(label);
         boton.addEventListener('click', () => {
             nav.querySelectorAll('.home-cat').forEach(item => item.classList.toggle('active', item === boton));
-            if (!categoria) renderizarTodasLasCategorias();
-            else mostrarCategoria(categoria.nombre || categoria.carpeta);
+            if (!categoria) {
+                renderizarTodasLasCategorias();
+                window.requestAnimationFrame(() => {
+                    desplazarASeccion(document.querySelector('#homeAllSection'));
+                });
+            } else {
+                mostrarCategoria(
+                    categoria.nombre || categoria.carpeta,
+                    { desplazar: true }
+                );
+            }
         });
         nav.append(boton);
     });

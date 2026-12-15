@@ -405,7 +405,7 @@ async function escanearCategoria(
       entrada =>
         entrada.name
     )
-    .filter(nombre => path.extname(nombre).toLowerCase() === '.png')
+    .filter(nombre => path.extname(nombre).toLowerCase() === '.webp')
     .sort((a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' }));
 
 

@@ -96,26 +96,8 @@ async function copiarDisenosOptimizados(
 
             if (!entrada.isFile()) continue;
 
-            if (/\.png$/i.test(entrada.name)) {
-                const rutaWebp = rutaDestino.replace(/\.png$/i, '.webp');
-                fs.mkdirSync(path.dirname(rutaWebp), { recursive: true });
-
-                await sharp(rutaOrigen)
-                    .resize({
-                        width: 1200,
-                        height: 1200,
-                        fit: 'inside',
-                        withoutEnlargement: true
-                    })
-                    .webp({
-                        quality: 84,
-                        alphaQuality: 90,
-                        effort: 5
-                    })
-                    .toFile(rutaWebp);
-
-                bytesOriginales += fs.statSync(rutaOrigen).size;
-                bytesOptimizados += fs.statSync(rutaWebp).size;
+            if (/\.webp$/i.test(entrada.name)) {
+                copiarArchivo(rutaOrigen, rutaDestino);
                 continue;
             }
 

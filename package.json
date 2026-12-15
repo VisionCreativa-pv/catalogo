@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "scan": "node scripts/scan-designs.js",
-    "build": "node scripts/build.js"
+    "build": "node scripts/build.js",
+    "optimizar": "node scripts/optimizar-imagenes.js"
   },
   "dependencies": {
     "pngjs": "^7.0.0"
