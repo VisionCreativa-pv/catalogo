@@ -293,15 +293,41 @@ function productoCoincideConContraste(item, identificadoresProducto) {
         .some(identificador => identificadoresProducto.has(identificador));
 }
 
+function obtenerConfiguracionContrasteBlanco(configuracion) {
+    const temaActivo =
+        configuracion?.home?.tema || 'default';
+    const playeras =
+        configuracion?.temas?.[temaActivo]?.playeras;
+    const lista =
+        Array.isArray(playeras?.contrasteBlanco)
+            ? playeras.contrasteBlanco
+            : [];
+
+    return {
+        temaActivo,
+        playeras,
+        lista
+    };
+}
+
+function normalizarColorTema(color, configuracion) {
+    const valor = String(color || '').trim();
+    const clave = normalizarTexto(valor);
+
+    return normalizarTexto(
+        configuracion?.colores?.[clave] || valor
+    );
+}
+
 export function obtenerColorPlayeraContrasteBlanco(
     producto,
     configuracion
 ) {
-    const lista =
-        configuracion
-            ?.home
-            ?.recomendaciones
-            ?.contrasteBlanco;
+    const {
+        temaActivo,
+        playeras,
+        lista
+    } = obtenerConfiguracionContrasteBlanco(configuracion);
 
     if (!Array.isArray(lista) || !lista.length) {
         return null;
@@ -322,9 +348,30 @@ export function obtenerColorPlayeraContrasteBlanco(
     null);
 
     const color = grupo?.colorPlayera;
-    return typeof color === 'string' && color.trim()
-        ? color.trim()
-        : null;
+    if (typeof color !== 'string' || !color.trim()) {
+        return null;
+    }
+
+    const coloresPermitidos =
+        Array.isArray(playeras?.contraste) && playeras.contraste.length
+            ? playeras.contraste
+            : playeras?.estampadoClaro;
+    const colorPermitido =
+        Array.isArray(coloresPermitidos) &&
+        coloresPermitidos.some(
+            colorTema =>
+                normalizarColorTema(colorTema, configuracion) ===
+                normalizarColorTema(color, configuracion)
+        );
+
+    if (!colorPermitido) {
+        console.warn(
+            `El color "${color}" de contrasteBlanco no está habilitado para el tema "${temaActivo}".`
+        );
+        return null;
+    }
+
+    return color.trim();
 }
 
 export function productoNecesitaContrasteBlanco(
@@ -342,11 +389,8 @@ export function productoNecesitaContrasteBlanco(
         return true;
     }
 
-    const lista =
-        configuracion
-            ?.home
-            ?.recomendaciones
-            ?.contrasteBlanco;
+    const { lista } =
+        obtenerConfiguracionContrasteBlanco(configuracion);
 
     if (!Array.isArray(lista) || !lista.length) {
         return false;

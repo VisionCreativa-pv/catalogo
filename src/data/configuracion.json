@@ -28,14 +28,7 @@
     "recomendaciones": {
       "mostrar": true,
       "titulo": "Recomendaciones del mes",
-      "categoria": "NAVIDAD",
-
-      "contrasteBlanco": [
-        {
-          "skus": ["MAE009", "MAE010", "VAPS0164"],
-          "colorPlayera": "azul"
-        }
-      ]
+      "categoria": "NAVIDAD"
     }
   },
 
@@ -44,6 +37,10 @@
     "azulClaro": "#8ec9f3",
     "azulSuave": "#dff1ff",
 
+    "negro": "#211e25",
+    "naranja": "#f97316",
+    "verde": "#356a43",
+    "mostaza": "#c99a22",
     "rojo": "#D81A21",
 
     "rosa": "#e95f83",
@@ -72,6 +69,12 @@
         "contraste": [
           "negro",
           "azul"
+        ],
+        "contrasteBlanco": [
+          {
+            "skus": ["MAE009", "MAE010", "VAPS0164"],
+            "colorPlayera": "azul"
+          }
         ]
       },
 
