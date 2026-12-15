@@ -5,7 +5,7 @@
   },
 
   "categoriasIgnoradas": ["san judas","DIA DE MUERTOS"],
-  "mostrarPestanaTodos": false,
+  "mostrarPestanaTodos": true,
 
   "home": {
     "tema": "default",
@@ -26,7 +26,8 @@
 
       "contrasteBlanco": [
         "MAE009",
-        "MAE010"
+        "MAE010",
+        "VAPS0164"
       ]
     }
   },
