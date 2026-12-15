@@ -7,6 +7,7 @@ import {
     cargarCatalogo,
     cargarConfiguracion,
     obtenerRutaImagen,
+    obtenerColorPlayeraContrasteBlanco,
     productoNecesitaContrasteBlanco
 } from './catalogo.js';
 
@@ -599,6 +600,35 @@ async function abrirDetallesProducto(producto, seleccionInicial = null, quoteKey
         if (expandir) {
             expandir.hidden = colores.length <= 3;
             expandir.onclick = abrirPanelColores;
+        }
+
+        const colorConfigurado =
+            String(producto.colorPlayeraContraste || '').trim().toLowerCase();
+
+        if (colorConfigurado) {
+            const hexConfigurado =
+                /^#[0-9a-f]{3,8}$/i.test(colorConfigurado)
+                    ? colorConfigurado
+                    : configuracion?.colores?.[colorConfigurado];
+
+            if (!hexConfigurado) {
+                console.warn(
+                    `Color de playera no configurado: "${producto.colorPlayeraContraste}". Define un HEX o una entrada en "colores".`
+                );
+            } else {
+                const colorExistente = colores.find(color =>
+                    String(color.id || '').toLowerCase() === colorConfigurado ||
+                    String(color.nombre || '').trim().toLowerCase() === colorConfigurado ||
+                    String(color.hex || '').toLowerCase() === String(hexConfigurado).toLowerCase()
+                );
+                const colorInicial = colorExistente || {
+                    id: colorConfigurado,
+                    nombre: colorConfigurado.charAt(0).toUpperCase() + colorConfigurado.slice(1),
+                    hex: hexConfigurado
+                };
+
+                seleccionarColor(colorInicial);
+            }
         }
     };
 
@@ -1299,6 +1329,10 @@ async function iniciarApp() {
                     printImage,
                     printPosition: imagen?.posicion === 'top' ? 'top' : 'center',
                     printView: imagen?.vista === 'back' ? 'back' : 'front',
+                    colorPlayeraContraste: obtenerColorPlayeraContrasteBlanco(
+                        producto,
+                        configuracion
+                    ),
                     printNeedsContrast: producto.necesitaContraste === true ||
                     imagen?.necesitaContraste === true ||
                     imagen?.estampadoClaro === true ||

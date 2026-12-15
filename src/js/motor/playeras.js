@@ -275,7 +275,9 @@ export function obtenerConfiguracionPlayera({
 
   presentacion = null,
 
-  indice = 0
+  indice = 0,
+
+  colorForzado = null
 
 } = {}) {
 
@@ -320,7 +322,12 @@ export function obtenerConfiguracionPlayera({
     Array.isArray(coloresContraste) &&
     coloresContraste.length > 0;
 
-  if (!playeraColor && !usarColorContraste) {
+  const colorForzadoNormalizado =
+    typeof colorForzado === 'string'
+      ? colorForzado.trim().toLowerCase()
+      : '';
+
+  if (!playeraColor && !usarColorContraste && !colorForzadoNormalizado) {
 
     return {
 
@@ -347,7 +354,7 @@ export function obtenerConfiguracionPlayera({
   --------------------------------------------------------
   */
 
-  const color =
+  const colorTema =
     obtenerColorPlayeraTema({
 
       configuracion,
@@ -360,21 +367,43 @@ export function obtenerConfiguracionPlayera({
 
     });
 
-  const colorNormalizado =
-    color.trim().toLowerCase();
-
   const tintesBase = {
       blanco: 'transparent',
       rosa: '#f39bc5',
       azul: '#86c8f2'
     };
 
-  const tinte =
-    tintesBase[colorNormalizado] ||
-    configuracion?.colores?.[colorNormalizado] ||
-    (/^#[0-9a-f]{3,8}$/i.test(colorNormalizado)
-      ? colorNormalizado
-      : null);
+  const tinteForzado =
+    colorForzadoNormalizado
+      ? tintesBase[colorForzadoNormalizado] ||
+        configuracion?.colores?.[colorForzadoNormalizado] ||
+        (/^#[0-9a-f]{3,8}$/i.test(colorForzadoNormalizado)
+          ? colorForzadoNormalizado
+          : null)
+      : null;
+
+  let color = colorTema;
+  let tinte = null;
+
+  if (colorForzadoNormalizado && tinteForzado) {
+    color = colorForzadoNormalizado;
+    tinte = tinteForzado;
+  } else {
+    if (colorForzadoNormalizado) {
+      console.warn(
+        `Color de playera no configurado: "${colorForzado}". Define un HEX o una entrada en "colores".`
+      );
+    }
+
+    color = colorTema;
+    const colorNormalizado = color.trim().toLowerCase();
+    tinte =
+      tintesBase[colorNormalizado] ||
+      configuracion?.colores?.[colorNormalizado] ||
+      (/^#[0-9a-f]{3,8}$/i.test(colorNormalizado)
+        ? colorNormalizado
+        : null);
+  }
 
 
   return {

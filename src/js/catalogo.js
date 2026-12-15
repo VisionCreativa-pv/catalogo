@@ -236,6 +236,97 @@ export function seleccionarProductosAleatorios(
 }
 
 
+function normalizarIdentificador(valor) {
+    return normalizarTexto(
+        String(valor || '')
+            .trim()
+            .replace(/\.(png|webp)$/i, '')
+    );
+}
+
+function obtenerIdentificadoresProducto(producto) {
+    const valores = [
+        producto?.sku,
+        producto?.numero,
+        producto?.codigo,
+        producto?.id,
+        producto?.nombre,
+        producto?.name,
+        producto?.titulo,
+        ...(Array.isArray(producto?.imagenes)
+            ? producto.imagenes.map(imagen => imagen?.archivo)
+            : [])
+    ];
+
+    return new Set(
+        valores
+            .map(normalizarIdentificador)
+            .filter(Boolean)
+    );
+}
+
+function obtenerIdentificadoresConfigurados(item) {
+    if (typeof item === 'string' || typeof item === 'number') {
+        return [normalizarIdentificador(item)].filter(Boolean);
+    }
+
+    if (!item || typeof item !== 'object') {
+        return [];
+    }
+
+    const identificadores = [
+        item.sku,
+        item.skus,
+        item.identificador,
+        item.identificadores,
+        item.nombre,
+        item.archivo
+    ].flat();
+
+    return identificadores
+        .map(normalizarIdentificador)
+        .filter(Boolean);
+}
+
+function productoCoincideConContraste(item, identificadoresProducto) {
+    return obtenerIdentificadoresConfigurados(item)
+        .some(identificador => identificadoresProducto.has(identificador));
+}
+
+export function obtenerColorPlayeraContrasteBlanco(
+    producto,
+    configuracion
+) {
+    const lista =
+        configuracion
+            ?.home
+            ?.recomendaciones
+            ?.contrasteBlanco;
+
+    if (!Array.isArray(lista) || !lista.length) {
+        return null;
+    }
+
+    const identificadoresProducto =
+        obtenerIdentificadoresProducto(producto);
+
+    const grupo = lista.reduce((grupoActual, item) =>
+        typeof item?.colorPlayera === 'string' &&
+        item.colorPlayera.trim() &&
+        productoCoincideConContraste(
+            item,
+            identificadoresProducto
+        )
+            ? item
+            : grupoActual,
+    null);
+
+    const color = grupo?.colorPlayera;
+    return typeof color === 'string' && color.trim()
+        ? color.trim()
+        : null;
+}
+
 export function productoNecesitaContrasteBlanco(
     producto,
     configuracion
@@ -261,32 +352,15 @@ export function productoNecesitaContrasteBlanco(
         return false;
     }
 
-    const valoresProducto = [
-        producto?.sku,
-        producto?.numero,
-        producto?.codigo,
-        producto?.id,
-        producto?.nombre,
-        producto?.name,
-        producto?.titulo
-    ]
-        .flatMap(valor => [valor, String(valor || '').trim().replace(/\.(png|webp)$/i, '')])
-        .map(normalizarTexto)
-        .filter(Boolean);
+    const identificadoresProducto =
+        obtenerIdentificadoresProducto(producto);
 
-    const imagenes = Array.isArray(producto?.imagenes)
-        ? producto.imagenes
-        : [];
-
-    imagenes.forEach(imagen => {
-        valoresProducto.push(normalizarTexto(imagen?.archivo));
-        valoresProducto.push(normalizarTexto(String(imagen?.archivo || '').replace(/\.(png|webp)$/i, '')));
-    });
-
-    return lista.some(item => {
-        const valor = normalizarTexto(String(item || '').trim().replace(/\.(png|webp)$/i, ''));
-        return Boolean(valor) && valoresProducto.includes(valor);
-    });
+    return lista.some(item =>
+        productoCoincideConContraste(
+            item,
+            identificadoresProducto
+        )
+    );
 }
 
 
