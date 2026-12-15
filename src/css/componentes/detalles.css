@@ -2378,19 +2378,15 @@
     }
 }
 
-/* Agranda levemente el mockup y el alto del visor solo en laptops. */
+/* En laptops, agranda la playera sin ampliar el estampado. */
 @media (min-width:700px) and (max-width:1920px) and (any-pointer:fine) {
-    #homeProductDetails .details-visual {
-        min-height:430px;
-    }
-
     #homeProductDetails .details-shirt {
-        width:min(96%, 400px);
+        width:min(100%, 420px);
     }
 
     #homeProductDetails .details-shirt-print {
-        width:50%;
-        height:50%;
-        left:25%;
+        width:min(48%, 200px);
+        height:min(48%, 200px);
+        left:calc(50% - min(24%, 100px));
     }
 }
