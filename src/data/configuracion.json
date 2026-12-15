@@ -31,13 +31,16 @@
       "categoria": "NAVIDAD",
 
       "contrasteBlanco": [
-        "MAE009",
-        "MAE010",
-        "VAPS0164"
+         {
+    "skus": ["MAE009", "MAE010", "VAPS0164"],
+    "colorPlayera": "azul"
+  }
       ]
     }
   },
 
+
+ 
   "colores": {
     "azul": "#1976d2",
     "azulClaro": "#8ec9f3",
