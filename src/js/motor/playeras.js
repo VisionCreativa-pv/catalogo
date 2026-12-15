@@ -375,8 +375,8 @@ export function obtenerConfiguracionPlayera({
 
   const tinteForzado =
     colorForzadoNormalizado
-      ? tintesBase[colorForzadoNormalizado] ||
-        configuracion?.colores?.[colorForzadoNormalizado] ||
+      ? configuracion?.colores?.[colorForzadoNormalizado] ||
+        tintesBase[colorForzadoNormalizado] ||
         (/^#[0-9a-f]{3,8}$/i.test(colorForzadoNormalizado)
           ? colorForzadoNormalizado
           : null)
