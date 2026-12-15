@@ -7,6 +7,7 @@ import {
 } from '../motor/playeras.js';
 import {
     obtenerRutaImagen,
+    obtenerColorPlayeraContrasteBlanco,
     productoNecesitaContrasteBlanco
 } from '../catalogo.js';
 
@@ -150,6 +151,10 @@ function obtenerPlayeraPortada(imagen, fondoTarjeta, indice, producto) {
         fondoTarjeta,
         indice,
         vista: imagen?.vista === 'back' ? 'back' : 'front',
+        colorForzado: obtenerColorPlayeraContrasteBlanco(
+            producto,
+            configuracionActual
+        ),
         presentacion: {
             playeraColor: tema?.playeras?.colorEnPortada === true
         }

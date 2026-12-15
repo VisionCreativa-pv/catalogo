@@ -2378,15 +2378,19 @@
     }
 }
 
-/* Amplía el mockup en ventanas de laptop sin cambiar el contenedor. */
+/* Agranda levemente el mockup y el alto del visor solo en laptops. */
 @media (min-width:700px) and (max-width:1920px) and (any-pointer:fine) {
+    #homeProductDetails .details-visual {
+        min-height:430px;
+    }
+
     #homeProductDetails .details-shirt {
-        width:min(92%, 380px);
+        width:min(96%, 400px);
     }
 
     #homeProductDetails .details-shirt-print {
-        width:48%;
-        height:48%;
-        left:26%;
+        width:50%;
+        height:50%;
+        left:25%;
     }
 }

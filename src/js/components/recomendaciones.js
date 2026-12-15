@@ -3,6 +3,7 @@
 } from '../motor/playeras.js';
 import {
   obtenerRutaImagen,
+  obtenerColorPlayeraContrasteBlanco,
   productoNecesitaContrasteBlanco
 } from '../catalogo.js';
 import {
@@ -192,6 +193,11 @@ function crearCardRecomendacion(
         imagen.vista === 'back'
           ? 'back'
           : 'front',
+
+      colorForzado: obtenerColorPlayeraContrasteBlanco(
+        producto,
+        configuracion
+      ),
 
       forzarBlanco:
         contrasteSobreBlanco

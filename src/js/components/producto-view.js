@@ -7,6 +7,7 @@
 import { crearHeader } from './header.js';
 import {
     obtenerRutaImagen,
+    obtenerColorPlayeraContrasteBlanco,
     productoNecesitaContrasteBlanco
 } from '../catalogo.js';
 import { obtenerConfiguracionPlayera } from '../motor/playeras.js';
@@ -366,7 +367,11 @@ function renderizarProducto(producto, categoria, indiceVista = 0) {
             vista: esEspalda ? 'back' : 'front',
             presentacion: {
                 playeraColor: temaActivo?.playeras?.colorEnPortada === true
-            }
+            },
+            colorForzado: obtenerColorPlayeraContrasteBlanco(
+                producto,
+                configuracion
+            )
         });
 
     const claseContraste =
