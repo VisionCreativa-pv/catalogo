@@ -518,7 +518,11 @@ photo.append(
 ========================================================= */
 
 function crearBloqueCategoria(
-    categoria
+    categoria,
+    {
+        productos: productosConfigurados,
+        mostrarVerTodo = true
+    } = {}
 ){
 
     const bloque =
@@ -581,12 +585,22 @@ function crearBloqueCategoria(
         'home-category-sub';
 
 
+    const productosCategoria =
+        Array.isArray(categoria.productos)
+            ? categoria.productos
+            : [];
+    const productos =
+        Array.isArray(productosConfigurados)
+            ? productosConfigurados
+            : productosCategoria;
+    const productosBloque =
+        mostrarVerTodo
+            ? productos.slice(0, 8)
+            : productos;
     const cantidad =
-        Array.isArray(
-            categoria.productos
-        )
-            ? categoria.productos.length
-            : 0;
+        productosConfigurados
+            ? productos.length
+            : productosCategoria.length;
 
 
     sub.textContent =
@@ -603,37 +617,37 @@ function crearBloqueCategoria(
        VER TODO
     ----------------------------------------------------- */
 
-    const verTodo =
-        document.createElement(
-            'button'
-        );
-
-    verTodo.type =
-        'button';
-
-    verTodo.className =
-        'home-see home-category-see';
-
-    verTodo.textContent =
-        'Ver todo';
-
-
-    verTodo.addEventListener(
-        'click',
-        () => {
-
-            mostrarCategoriaCompleta(
-                categoria
+    if (mostrarVerTodo) {
+        const verTodo =
+            document.createElement(
+                'button'
             );
 
-        }
-    );
+        verTodo.type =
+            'button';
 
+        verTodo.className =
+            'home-see home-category-see';
 
-    head.append(
-        textos,
-        verTodo
-    );
+        verTodo.textContent =
+            'Ver todo';
+
+        verTodo.addEventListener(
+            'click',
+            () => {
+                mostrarCategoriaCompleta(
+                    categoria
+                );
+            }
+        );
+
+        head.append(
+            textos,
+            verTodo
+        );
+    } else {
+        head.append(textos);
+    }
 
 
     /* =====================================================
@@ -649,16 +663,7 @@ function crearBloqueCategoria(
         'home-category-grid';
 
 
-    const productos =
-        Array.isArray(
-            categoria.productos
-        )
-            ? categoria.productos
-            : [];
-
-
-    productos
-        .slice(0,8)
+    productosBloque
         .forEach(
         (producto, indice) => {
 
@@ -690,6 +695,84 @@ function crearBloqueCategoria(
 
     return bloque;
 
+}
+
+
+function normalizarTextoBusqueda(valor) {
+    return String(valor || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .trim()
+        .toLocaleLowerCase('es-MX');
+}
+
+
+function obtenerTextoBuscable(categoria, producto) {
+    return [
+        categoria?.nombre,
+        categoria?.carpeta,
+        producto?.sku,
+        producto?.codigo,
+        producto?.numero,
+        producto?.id,
+        producto?.nombre,
+        producto?.name,
+        producto?.titulo,
+        producto?.descripcion,
+        producto?.tags,
+        producto?.etiquetas,
+        ...(Array.isArray(producto?.imagenes)
+            ? producto.imagenes.map(imagen => imagen?.archivo)
+            : [])
+    ]
+        .flat()
+        .filter(Boolean)
+        .join(' ');
+}
+
+
+export function renderizarResultadosBusqueda(
+    catalogo,
+    configuracion,
+    query,
+    contenedor
+) {
+    catalogoActual = catalogo;
+    configuracionActual = configuracion;
+
+    const termino = normalizarTextoBusqueda(query);
+    if (!contenedor || !termino) {
+        contenedor?.replaceChildren();
+        return 0;
+    }
+
+    const bloques = [];
+    let total = 0;
+
+    (Array.isArray(catalogo?.categorias) ? catalogo.categorias : [])
+        .forEach(categoria => {
+            const productos = (Array.isArray(categoria?.productos) ? categoria.productos : [])
+                .filter(producto =>
+                    normalizarTextoBusqueda(
+                        obtenerTextoBuscable(categoria, producto)
+                    ).includes(termino)
+                );
+
+            if (!productos.length) return;
+
+            const bloque = crearBloqueCategoria(categoria, {
+                productos,
+                mostrarVerTodo: false
+            });
+            if (!bloques.length) {
+                bloque.classList.add('search-first-result');
+            }
+            bloques.push(bloque);
+            total += productos.length;
+        });
+
+    contenedor.replaceChildren(...bloques);
+    return total;
 }
 
 

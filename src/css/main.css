@@ -171,7 +171,8 @@
         width: min(330px, 78vw);
         max-height: min(400px, 45dvh);
     }
-    #catalogHome.search-active #homeDesignGrid .home-category-block.search-first-result {
+    #catalogHome.search-active #homeDesignGrid .home-category-block.search-first-result,
+    #catalogHome.search-active #homeSearchResults .home-category-block.search-first-result {
         margin-top: 28px;
     }
     #catalogHome .home-topbar.search-active {

@@ -501,7 +501,7 @@
 .producto-view-shirt::before {
     content: "";
     position: absolute;
-    inset: 0;
+    inset: -5%;
     z-index: 2;
     pointer-events: none;
     background: var(--shirt-tint, transparent);
@@ -515,13 +515,13 @@
 
 .producto-view-shirt-base {
     position: absolute;
-    inset: 0;
+    inset: -5%;
     z-index: 1;
 
     display: block;
 
-    width: 100%;
-    height: 100%;
+    width: 110%;
+    height: 110%;
 
     object-fit: contain;
 
@@ -538,8 +538,8 @@
 
     display: block;
 
-    width: 40%;
-    height: 40%;
+    width: 46%;
+    height: 46%;
 
     object-fit: contain;
 
@@ -553,16 +553,16 @@
 ========================================================= */
 
 .producto-view-print.print-front.print-top {
-    width: 40%;
-    height: 40%;
+    width: 46%;
+    height: 46%;
 
-    left: 30%;
+    left: 27%;
     top: 18%;
 }
 
 .producto-view-print.print-front.print-center {
     top: 28%;
-    left: 30%;
+    left: 27%;
 }
 
 
@@ -572,12 +572,12 @@
 
 .producto-view-print.print-back.print-top {
     top: 10%;
-    left: 30%;
+    left: 27%;
 }
 
 .producto-view-print.print-back.print-center {
     top: 24%;
-    left: 30%;
+    left: 27%;
 }
 
 

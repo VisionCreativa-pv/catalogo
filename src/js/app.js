@@ -15,7 +15,8 @@ import {
 } from './components/recomendaciones.js';
 
 import {
-    renderizarColecciones
+    renderizarColecciones,
+    renderizarResultadosBusqueda
 } from './components/colecciones.js';
 
 import {
@@ -164,12 +165,19 @@ function inicializarBusqueda(catalogo, configuracion) {
     const toggleButton = document.getElementById('headerSearchButton');
     const home = document.getElementById('catalogHome');
     const header = toggleButton?.closest('.home-topbar');
-    if (!panel || !input || !status || !toggleButton || !home || !header) return;
+    const designGrid = document.getElementById('homeDesignGrid');
+    if (!panel || !input || !status || !toggleButton || !home || !header || !designGrid) return;
 
     const normalizar = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es-MX').trim();
+    const searchResults = document.createElement('div');
+    searchResults.id = 'homeSearchResults';
+    searchResults.className = `${designGrid.className} home-search-results`;
+    searchResults.hidden = true;
+    searchResults.style.display = 'none';
+    designGrid.insertAdjacentElement('afterend', searchResults);
     let scrollResultadosTimer;
     const desplazarAResultado = () => {
-        const primero = [...document.querySelectorAll('#homeDesignGrid .home-category-block')]
+        const primero = [...searchResults.querySelectorAll('.home-category-block')]
             .find(block => block.classList.contains('search-first-result'));
         if (!primero && emptyState && !emptyState.hidden) {
             home.scrollTo({ top: 0, behavior: 'smooth' });
@@ -185,21 +193,12 @@ function inicializarBusqueda(catalogo, configuracion) {
     };
     const actualizarResultados = () => {
         const query = normalizar(input.value);
-        const cards = [...document.querySelectorAll('#homeDesignGrid .home-card')];
-        let total = 0;
-        cards.forEach(card => {
-            const coincide = !query || normalizar(card.dataset.search || card.textContent).includes(query);
-            card.classList.toggle('search-hidden', !coincide);
-            if (coincide) total++;
-        });
-        const bloques = [...document.querySelectorAll('#homeDesignGrid .home-category-block')];
-        bloques.forEach(block => {
-            block.classList.toggle('search-empty', !block.querySelector('.home-card:not(.search-hidden)'));
-            block.classList.remove('search-first-result');
-        });
-        if (query) {
-            bloques.find(block => !block.classList.contains('search-empty'))?.classList.add('search-first-result');
-        }
+        const total = query
+            ? renderizarResultadosBusqueda(catalogo, configuracion, query, searchResults)
+            : 0;
+        designGrid.style.display = query ? 'none' : '';
+        searchResults.hidden = !query;
+        searchResults.style.display = query ? '' : 'none';
         if (emptyState) emptyState.hidden = !query || total > 0;
         status.hidden = !query;
         status.textContent = total
@@ -217,9 +216,10 @@ function inicializarBusqueda(catalogo, configuracion) {
         home.classList.remove('search-active');
         header.classList.remove('search-active');
         input.value = '';
-        document.querySelectorAll('.search-hidden').forEach(card => card.classList.remove('search-hidden'));
-        document.querySelectorAll('.search-empty').forEach(block => block.classList.remove('search-empty'));
-        document.querySelectorAll('.search-first-result').forEach(block => block.classList.remove('search-first-result'));
+        designGrid.style.display = '';
+        searchResults.replaceChildren();
+        searchResults.hidden = true;
+        searchResults.style.display = 'none';
         if (emptyState) emptyState.hidden = true;
         status.hidden = true;
         status.textContent = '';
@@ -254,7 +254,7 @@ function inicializarBusqueda(catalogo, configuracion) {
     });
     document.addEventListener('click', event => {
         if (panel.hidden || !header.classList.contains('search-active')) return;
-        if (event.target.closest('#homeDesignGrid .home-card')) cerrarBusqueda();
+        if (event.target.closest('#homeDesignGrid .home-card, #homeSearchResults .home-card')) cerrarBusqueda();
     }, true);
     input.addEventListener('input', actualizarResultados);
     panel.addEventListener('submit', event => event.preventDefault());
