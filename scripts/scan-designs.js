@@ -1,6 +1,6 @@
 ﻿import fs from 'node:fs';
 import path from 'node:path';
-import { PNG } from 'pngjs';
+import sharp from 'sharp';
 import {
   categoriaEstaIgnorada,
   normalizarCategoria,
@@ -61,27 +61,21 @@ function normalizarTexto(valor) {
 
 /*
 ==========================================================
-LEER PNG
+LEER IMAGEN
 ==========================================================
 */
 
-function leerPNG(rutaArchivo) {
+async function leerImagen(rutaArchivo) {
+  const { data, info } = await sharp(rutaArchivo)
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
 
-  return new Promise(
-    (resolve, reject) => {
-
-      fs.createReadStream(rutaArchivo)
-        .pipe(new PNG())
-        .on('parsed', function () {
-
-          resolve(this);
-
-        })
-        .on('error', reject);
-
-    }
-  );
-
+  return {
+    data,
+    width: info.width,
+    height: info.height
+  };
 }
 
 
@@ -91,7 +85,7 @@ ANÁLISIS DEL ESTAMPADO
 ==========================================================
 */
 
-function analizarImagen(png) {
+function analizarImagen(imagen) {
 
   let pixelesVisibles = 0;
 
@@ -101,30 +95,30 @@ function analizarImagen(png) {
 
   for (
     let y = 0;
-    y < png.height;
+    y < imagen.height;
     y++
   ) {
 
     for (
       let x = 0;
-      x < png.width;
+      x < imagen.width;
       x++
     ) {
 
       const indice =
-        (png.width * y + x) << 2;
+        (imagen.width * y + x) << 2;
 
       const r =
-        png.data[indice];
+        imagen.data[indice];
 
       const g =
-        png.data[indice + 1];
+        imagen.data[indice + 1];
 
       const b =
-        png.data[indice + 2];
+        imagen.data[indice + 2];
 
       const a =
-        png.data[indice + 3];
+        imagen.data[indice + 3];
 
       if (a < ALPHA_MINIMO) {
         continue;
@@ -443,15 +437,15 @@ async function escanearCategoria(
       );
 
 
-    const png =
-      await leerPNG(
+    const imagenDecodificada =
+      await leerImagen(
         rutaCompleta
       );
 
 
     const analisis =
       analizarImagen(
-        png
+        imagenDecodificada
       );
 
 
@@ -480,11 +474,11 @@ async function escanearCategoria(
 
       vista: datosArchivo.vista,
 
-      posicion: png.width >= png.height ? 'top' : 'center',
+      posicion: imagenDecodificada.width >= imagenDecodificada.height ? 'top' : 'center',
 
       vistaCodigo: datosArchivo.vistaCodigo,
 
-      posicionCodigo: png.width >= png.height ? 'T' : 'C',
+      posicionCodigo: imagenDecodificada.width >= imagenDecodificada.height ? 'T' : 'C',
 
       estampadoClaro:
         analisis.estampadoClaro,

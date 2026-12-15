@@ -1,7 +1,7 @@
 {
   "version": 4,
   "folioSiguiente": 346,
-  "generado": "2026-12-15T19:12:20.271Z",
+  "generado": "2026-12-15T20:29:50.632Z",
   "categorias": [
     {
       "nombre": "AÑO NUEVO",
@@ -13,15 +13,15 @@
           "sku": "ANOF0267",
           "imagenes": [
             {
-              "archivo": "¡Feliz Año Nuevo 2027 en Oro.png",
+              "archivo": "¡Feliz Año Nuevo 2027 en Oro.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.015,
-              "porcentajeColorido": 0.7875
+              "porcentajeClaro": 0.0053,
+              "porcentajeColorido": 0.8048
             }
           ]
         },
@@ -30,15 +30,15 @@
           "sku": "OYOA0268",
           "imagenes": [
             {
-              "archivo": "Año Nuevo 2027 con Brillos y Champagne.png",
+              "archivo": "Año Nuevo 2027 con Brillos y Champagne.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.0987,
-              "porcentajeColorido": 0.6365
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0778,
+              "porcentajeColorido": 0.6565
             }
           ]
         },
@@ -47,15 +47,15 @@
           "sku": "AHON0269",
           "imagenes": [
             {
-              "archivo": "Año Nuevo 2027 con champagne.png",
+              "archivo": "Año Nuevo 2027 con champagne.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.0884,
-              "porcentajeColorido": 0.7683
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0593,
+              "porcentajeColorido": 0.7988
             }
           ]
         },
@@ -64,15 +64,15 @@
           "sku": "RELD0270",
           "imagenes": [
             {
-              "archivo": "Árbol navideño arcoíris brillante.png",
+              "archivo": "Árbol navideño arcoíris brillante.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.6389,
-              "porcentajeColorido": 0.3155
+              "porcentajeClaro": 0.6336,
+              "porcentajeColorido": 0.3226
             }
           ]
         },
@@ -81,15 +81,15 @@
           "sku": "IBIS0271",
           "imagenes": [
             {
-              "archivo": "Brindis de Fin de Año 2027 (1).png",
+              "archivo": "Brindis de Fin de Año 2027 (1).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1623,
-              "porcentajeColorido": 0.5033
+              "porcentajeClaro": 0.1523,
+              "porcentajeColorido": 0.5113
             }
           ]
         },
@@ -98,15 +98,15 @@
           "sku": "INRA0272",
           "imagenes": [
             {
-              "archivo": "Brindis de Fin de Año 2027.png",
+              "archivo": "Brindis de Fin de Año 2027.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1115,
-              "porcentajeColorido": 0.6771
+              "porcentajeClaro": 0.091,
+              "porcentajeColorido": 0.6959
             }
           ]
         },
@@ -115,15 +115,15 @@
           "sku": "OOBN0273",
           "imagenes": [
             {
-              "archivo": "Brindis Dorado de Fin de Año 2027 (1).png",
+              "archivo": "Brindis Dorado de Fin de Año 2027 (1).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.191,
-              "porcentajeColorido": 0.2131
+              "porcentajeClaro": 0.1819,
+              "porcentajeColorido": 0.218
             }
           ]
         },
@@ -132,15 +132,15 @@
           "sku": "ODOO0274",
           "imagenes": [
             {
-              "archivo": "Brindis Dorado de Fin de Año 2027.png",
+              "archivo": "Brindis Dorado de Fin de Año 2027.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.191,
-              "porcentajeColorido": 0.2131
+              "porcentajeClaro": 0.1819,
+              "porcentajeColorido": 0.218
             }
           ]
         },
@@ -149,14 +149,14 @@
           "sku": "DEGC0275",
           "imagenes": [
             {
-              "archivo": "Diseño tipográfico ¡Feliz Año Nuevo!.png",
+              "archivo": "Diseño tipográfico ¡Feliz Año Nuevo!.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0031,
+              "porcentajeClaro": 0.0026,
               "porcentajeColorido": 0.0936
             }
           ]
@@ -166,15 +166,15 @@
           "sku": "VNOO0276",
           "imagenes": [
             {
-              "archivo": "Emblema Dorado de Feliz Año Nuevo 2027.png",
+              "archivo": "Emblema Dorado de Feliz Año Nuevo 2027.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0516,
-              "porcentajeColorido": 0.7143
+              "porcentajeClaro": 0.0358,
+              "porcentajeColorido": 0.7254
             }
           ]
         },
@@ -183,15 +183,15 @@
           "sku": "EEFB0277",
           "imagenes": [
             {
-              "archivo": "Emblema festivo de Año Nuevo 2027.png",
+              "archivo": "Emblema festivo de Año Nuevo 2027.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1128,
-              "porcentajeColorido": 0.6062
+              "porcentajeClaro": 0.101,
+              "porcentajeColorido": 0.6301
             }
           ]
         },
@@ -200,15 +200,15 @@
           "sku": "ONDM0278",
           "imagenes": [
             {
-              "archivo": "Familia celebra Fin de Año 2027.png",
+              "archivo": "Familia celebra Fin de Año 2027.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1096,
-              "porcentajeColorido": 0.5593
+              "porcentajeClaro": 0.0996,
+              "porcentajeColorido": 0.5721
             }
           ]
         },
@@ -217,15 +217,15 @@
           "sku": "AEOI0279",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027 Brillante.png",
+              "archivo": "Feliz Año Nuevo 2027 Brillante.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.108,
-              "porcentajeColorido": 0.6452
+              "porcentajeClaro": 0.0926,
+              "porcentajeColorido": 0.6613
             }
           ]
         },
@@ -234,15 +234,15 @@
           "sku": "DNER0280",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027 con Brindis y Fuegos Artificiales (1).png",
+              "archivo": "Feliz Año Nuevo 2027 con Brindis y Fuegos Artificiales (1).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3324,
-              "porcentajeColorido": 0.2994
+              "porcentajeClaro": 0.3151,
+              "porcentajeColorido": 0.3146
             }
           ]
         },
@@ -251,15 +251,15 @@
           "sku": "NRFN0281",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027 con Brindis y Fuegos Artificiales.png",
+              "archivo": "Feliz Año Nuevo 2027 con Brindis y Fuegos Artificiales.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3605,
-              "porcentajeColorido": 0.3612
+              "porcentajeClaro": 0.3345,
+              "porcentajeColorido": 0.3773
             }
           ]
         },
@@ -268,15 +268,15 @@
           "sku": "DOOR0282",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027 Dorado (1).png",
+              "archivo": "Feliz Año Nuevo 2027 Dorado (1).webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0966,
-              "porcentajeColorido": 0.587
+              "porcentajeClaro": 0.0842,
+              "porcentajeColorido": 0.5977
             }
           ]
         },
@@ -285,15 +285,15 @@
           "sku": "OAEO0283",
           "imagenes": [
             {
-              "archivo": "FELIZ Año Nuevo 2027 Dorado (2).png",
+              "archivo": "FELIZ Año Nuevo 2027 Dorado (2).webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0349,
-              "porcentajeColorido": 0.7071
+              "porcentajeClaro": 0.0145,
+              "porcentajeColorido": 0.7302
             }
           ]
         },
@@ -302,15 +302,15 @@
           "sku": "OINU0284",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027 Dorado.png",
+              "archivo": "Feliz Año Nuevo 2027 Dorado.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3242,
-              "porcentajeColorido": 0.3112
+              "porcentajeClaro": 0.3184,
+              "porcentajeColorido": 0.3116
             }
           ]
         },
@@ -319,15 +319,15 @@
           "sku": "UZOE0285",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027 Festivo.png",
+              "archivo": "Feliz Año Nuevo 2027 Festivo.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.0876,
-              "porcentajeColorido": 0.6332
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0753,
+              "porcentajeColorido": 0.648
             }
           ]
         },
@@ -336,15 +336,15 @@
           "sku": "LUZI0286",
           "imagenes": [
             {
-              "archivo": "Feliz Año Nuevo 2027__end__.png",
+              "archivo": "Feliz Año Nuevo 2027__end__.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.2827,
-              "porcentajeColorido": 0.7003
+              "porcentajeClaro": 0.2687,
+              "porcentajeColorido": 0.7019
             }
           ]
         },
@@ -353,15 +353,15 @@
           "sku": "NAFO0287",
           "imagenes": [
             {
-              "archivo": "Fin de Año 2027 con Brindis Dorado.png",
+              "archivo": "Fin de Año 2027 con Brindis Dorado.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0297,
-              "porcentajeColorido": 0.238
+              "porcentajeClaro": 0.0262,
+              "porcentajeColorido": 0.2409
             }
           ]
         },
@@ -370,15 +370,15 @@
           "sku": "OLLR0288",
           "imagenes": [
             {
-              "archivo": "Globos arcoíris 2027 con brillo dorado.png",
+              "archivo": "Globos arcoíris 2027 con brillo dorado.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0288,
-              "porcentajeColorido": 0.9661
+              "porcentajeClaro": 0.0192,
+              "porcentajeColorido": 0.9792
             }
           ]
         },
@@ -387,15 +387,15 @@
           "sku": "POIA0289",
           "imagenes": [
             {
-              "archivo": "Merry Christmas con copos de nieve.png",
+              "archivo": "Merry Christmas con copos de nieve.webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3529,
-              "porcentajeColorido": 0.2549
+              "porcentajeClaro": 0.3492,
+              "porcentajeColorido": 0.2558
             }
           ]
         }
@@ -1441,8 +1441,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.108,
-              "porcentajeColorido": 0.6551
+              "porcentajeClaro": 0.0887,
+              "porcentajeColorido": 0.6897
             }
           ]
         },
@@ -1458,8 +1458,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0423,
-              "porcentajeColorido": 0.7922
+              "porcentajeClaro": 0.0417,
+              "porcentajeColorido": 0.791
             }
           ]
         },
@@ -1475,8 +1475,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3614,
-              "porcentajeColorido": 0.419
+              "porcentajeClaro": 0.3661,
+              "porcentajeColorido": 0.4089
             }
           ]
         },
@@ -1492,8 +1492,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1484,
-              "porcentajeColorido": 0.3987
+              "porcentajeClaro": 0.1483,
+              "porcentajeColorido": 0.4005
             }
           ]
         },
@@ -1509,8 +1509,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0919,
-              "porcentajeColorido": 0.6695
+              "porcentajeClaro": 0.0896,
+              "porcentajeColorido": 0.6763
             }
           ]
         },
@@ -1526,8 +1526,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.105,
-              "porcentajeColorido": 0.5596
+              "porcentajeClaro": 0.1031,
+              "porcentajeColorido": 0.5619
             }
           ]
         },
@@ -1543,8 +1543,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.047,
-              "porcentajeColorido": 0.7395
+              "porcentajeClaro": 0.0458,
+              "porcentajeColorido": 0.7456
             }
           ]
         },
@@ -1560,8 +1560,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1506,
-              "porcentajeColorido": 0.6075
+              "porcentajeClaro": 0.1472,
+              "porcentajeColorido": 0.6192
             }
           ]
         },
@@ -1578,7 +1578,7 @@
               "estampadoClaro": true,
               "necesitaContraste": true,
               "porcentajeClaro": 0.2077,
-              "porcentajeColorido": 0.4362
+              "porcentajeColorido": 0.4394
             }
           ]
         },
@@ -1594,8 +1594,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0832,
-              "porcentajeColorido": 0.3761
+              "porcentajeClaro": 0.0821,
+              "porcentajeColorido": 0.3798
             }
           ]
         },
@@ -1611,8 +1611,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0799,
-              "porcentajeColorido": 0.623
+              "porcentajeClaro": 0.0769,
+              "porcentajeColorido": 0.6391
             }
           ]
         },
@@ -1628,8 +1628,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0695,
-              "porcentajeColorido": 0.7374
+              "porcentajeClaro": 0.0689,
+              "porcentajeColorido": 0.7363
             }
           ]
         },
@@ -1645,8 +1645,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.089,
-              "porcentajeColorido": 0.6276
+              "porcentajeClaro": 0.0861,
+              "porcentajeColorido": 0.627
             }
           ]
         },
@@ -1662,8 +1662,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0781,
-              "porcentajeColorido": 0.8339
+              "porcentajeClaro": 0.0747,
+              "porcentajeColorido": 0.8437
             }
           ]
         },
@@ -1679,8 +1679,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0495,
-              "porcentajeColorido": 0.7716
+              "porcentajeClaro": 0.0456,
+              "porcentajeColorido": 0.7939
             }
           ]
         },
@@ -1696,8 +1696,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1297,
-              "porcentajeColorido": 0.745
+              "porcentajeClaro": 0.1249,
+              "porcentajeColorido": 0.7499
             }
           ]
         },
@@ -1713,8 +1713,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1352,
-              "porcentajeColorido": 0.7474
+              "porcentajeClaro": 0.1291,
+              "porcentajeColorido": 0.7647
             }
           ]
         },
@@ -1730,8 +1730,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1237,
-              "porcentajeColorido": 0.6406
+              "porcentajeClaro": 0.1165,
+              "porcentajeColorido": 0.6501
             }
           ]
         },
@@ -1747,8 +1747,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0331,
-              "porcentajeColorido": 0.6939
+              "porcentajeClaro": 0.0315,
+              "porcentajeColorido": 0.7027
             }
           ]
         },
@@ -1764,8 +1764,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0101,
-              "porcentajeColorido": 0.7856
+              "porcentajeClaro": 0.0095,
+              "porcentajeColorido": 0.7913
             }
           ]
         },
@@ -1781,8 +1781,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0621,
-              "porcentajeColorido": 0.7063
+              "porcentajeClaro": 0.0607,
+              "porcentajeColorido": 0.7117
             }
           ]
         },
@@ -1798,8 +1798,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.2521,
-              "porcentajeColorido": 0.6928
+              "porcentajeClaro": 0.2506,
+              "porcentajeColorido": 0.6937
             }
           ]
         },
@@ -1815,8 +1815,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.2499,
-              "porcentajeColorido": 0.5139
+              "porcentajeClaro": 0.2495,
+              "porcentajeColorido": 0.5044
             }
           ]
         },
@@ -1832,8 +1832,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0999,
-              "porcentajeColorido": 0.6276
+              "porcentajeClaro": 0.1001,
+              "porcentajeColorido": 0.6341
             }
           ]
         },
@@ -1849,8 +1849,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1326,
-              "porcentajeColorido": 0.5367
+              "porcentajeClaro": 0.1311,
+              "porcentajeColorido": 0.5469
             }
           ]
         },
@@ -1866,8 +1866,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0018,
-              "porcentajeColorido": 0.6088
+              "porcentajeClaro": 0.0015,
+              "porcentajeColorido": 0.6047
             }
           ]
         },
@@ -1883,8 +1883,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.004,
-              "porcentajeColorido": 0.585
+              "porcentajeClaro": 0.0033,
+              "porcentajeColorido": 0.568
             }
           ]
         },
@@ -1900,8 +1900,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0475,
-              "porcentajeColorido": 0.5574
+              "porcentajeClaro": 0.0465,
+              "porcentajeColorido": 0.5598
             }
           ]
         },
@@ -1917,8 +1917,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.5988,
-              "porcentajeColorido": 0.4006
+              "porcentajeClaro": 0.5946,
+              "porcentajeColorido": 0.4052
             }
           ]
         },
@@ -1934,8 +1934,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3579,
-              "porcentajeColorido": 0.6413
+              "porcentajeClaro": 0.3553,
+              "porcentajeColorido": 0.6445
             }
           ]
         },
@@ -1951,8 +1951,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.6679,
-              "porcentajeColorido": 0.3318
+              "porcentajeClaro": 0.665,
+              "porcentajeColorido": 0.3351
             }
           ]
         },
@@ -1968,8 +1968,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.4499,
-              "porcentajeColorido": 0.5493
+              "porcentajeClaro": 0.448,
+              "porcentajeColorido": 0.5522
             }
           ]
         },
@@ -1985,8 +1985,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.7471,
-              "porcentajeColorido": 0.0447
+              "porcentajeClaro": 0.7404,
+              "porcentajeColorido": 0.0474
             }
           ]
         },
@@ -2002,8 +2002,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0989,
-              "porcentajeColorido": 0.6548
+              "porcentajeClaro": 0.0903,
+              "porcentajeColorido": 0.6638
             }
           ]
         },
@@ -2019,8 +2019,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1419,
-              "porcentajeColorido": 0.5871
+              "porcentajeClaro": 0.1296,
+              "porcentajeColorido": 0.5997
             }
           ]
         },
@@ -2034,10 +2034,10 @@
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.0925,
-              "porcentajeColorido": 0.8062
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0774,
+              "porcentajeColorido": 0.8299
             }
           ]
         },
@@ -2051,10 +2051,10 @@
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.0883,
-              "porcentajeColorido": 0.5571
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0758,
+              "porcentajeColorido": 0.5774
             }
           ]
         },
@@ -2068,10 +2068,10 @@
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.0802,
-              "porcentajeColorido": 0.667
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0666,
+              "porcentajeColorido": 0.6722
             }
           ]
         },
@@ -2087,8 +2087,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0357,
-              "porcentajeColorido": 0.6507
+              "porcentajeClaro": 0.0244,
+              "porcentajeColorido": 0.6849
             }
           ]
         },
@@ -2104,8 +2104,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1687,
-              "porcentajeColorido": 0.4598
+              "porcentajeClaro": 0.1537,
+              "porcentajeColorido": 0.4518
             }
           ]
         },
@@ -2121,8 +2121,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1477,
-              "porcentajeColorido": 0.5591
+              "porcentajeClaro": 0.1429,
+              "porcentajeColorido": 0.5737
             }
           ]
         },
@@ -2138,8 +2138,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1325,
-              "porcentajeColorido": 0.5089
+              "porcentajeClaro": 0.1235,
+              "porcentajeColorido": 0.5287
             }
           ]
         },
@@ -2156,7 +2156,7 @@
               "estampadoClaro": false,
               "necesitaContraste": false,
               "porcentajeClaro": 0,
-              "porcentajeColorido": 0.9198
+              "porcentajeColorido": 0.9159
             }
           ]
         },
@@ -2172,8 +2172,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1753,
-              "porcentajeColorido": 0.5044
+              "porcentajeClaro": 0.1691,
+              "porcentajeColorido": 0.5215
             }
           ]
         },
@@ -2189,8 +2189,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3912,
-              "porcentajeColorido": 0.4145
+              "porcentajeClaro": 0.3891,
+              "porcentajeColorido": 0.418
             }
           ]
         },
@@ -2206,8 +2206,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0172,
-              "porcentajeColorido": 0.8347
+              "porcentajeClaro": 0.0137,
+              "porcentajeColorido": 0.8431
             }
           ]
         },
@@ -2223,8 +2223,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.001,
-              "porcentajeColorido": 0.9865
+              "porcentajeClaro": 0.0001,
+              "porcentajeColorido": 0.9917
             }
           ]
         },
@@ -2240,8 +2240,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0392,
-              "porcentajeColorido": 0.6087
+              "porcentajeClaro": 0.0343,
+              "porcentajeColorido": 0.6134
             }
           ]
         },
@@ -2257,8 +2257,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0504,
-              "porcentajeColorido": 0.5731
+              "porcentajeClaro": 0.049,
+              "porcentajeColorido": 0.5702
             }
           ]
         },
@@ -2274,8 +2274,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0055,
-              "porcentajeColorido": 0.8574
+              "porcentajeClaro": 0.0044,
+              "porcentajeColorido": 0.864
             }
           ]
         },
@@ -2291,8 +2291,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0286,
-              "porcentajeColorido": 0.7802
+              "porcentajeClaro": 0.0228,
+              "porcentajeColorido": 0.7911
             }
           ]
         },
@@ -2308,8 +2308,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0167,
-              "porcentajeColorido": 0.8524
+              "porcentajeClaro": 0.0123,
+              "porcentajeColorido": 0.8695
             }
           ]
         },
@@ -2326,7 +2326,7 @@
               "estampadoClaro": false,
               "necesitaContraste": false,
               "porcentajeClaro": 0,
-              "porcentajeColorido": 0.9032
+              "porcentajeColorido": 0.9067
             }
           ]
         },
@@ -2342,8 +2342,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0476,
-              "porcentajeColorido": 0.5171
+              "porcentajeClaro": 0.0361,
+              "porcentajeColorido": 0.5026
             }
           ]
         },
@@ -2359,8 +2359,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0452,
-              "porcentajeColorido": 0.7179
+              "porcentajeClaro": 0.0343,
+              "porcentajeColorido": 0.7361
             }
           ]
         },
@@ -2376,8 +2376,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.008,
-              "porcentajeColorido": 0.8658
+              "porcentajeClaro": 0.0048,
+              "porcentajeColorido": 0.8735
             }
           ]
         },
@@ -2393,8 +2393,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0006,
-              "porcentajeColorido": 0.8196
+              "porcentajeClaro": 0.0001,
+              "porcentajeColorido": 0.8246
             }
           ]
         },
@@ -2411,7 +2411,7 @@
               "estampadoClaro": false,
               "necesitaContraste": false,
               "porcentajeClaro": 0,
-              "porcentajeColorido": 0.0015
+              "porcentajeColorido": 0
             }
           ]
         },
@@ -2427,8 +2427,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0049,
-              "porcentajeColorido": 0.8171
+              "porcentajeClaro": 0.0035,
+              "porcentajeColorido": 0.8247
             }
           ]
         },
@@ -2444,8 +2444,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0111,
-              "porcentajeColorido": 0.7559
+              "porcentajeClaro": 0.0075,
+              "porcentajeColorido": 0.761
             }
           ]
         },
@@ -2461,8 +2461,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0261,
-              "porcentajeColorido": 0.7634
+              "porcentajeClaro": 0.0218,
+              "porcentajeColorido": 0.7689
             }
           ]
         },
@@ -2478,8 +2478,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0357,
-              "porcentajeColorido": 0.7221
+              "porcentajeClaro": 0.0319,
+              "porcentajeColorido": 0.721
             }
           ]
         },
@@ -2495,8 +2495,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0295,
-              "porcentajeColorido": 0.7811
+              "porcentajeClaro": 0.0148,
+              "porcentajeColorido": 0.8018
             }
           ]
         },
@@ -2512,8 +2512,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0146,
-              "porcentajeColorido": 0.8116
+              "porcentajeClaro": 0.0102,
+              "porcentajeColorido": 0.8133
             }
           ]
         },
@@ -2529,8 +2529,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1084,
-              "porcentajeColorido": 0.601
+              "porcentajeClaro": 0.1011,
+              "porcentajeColorido": 0.6056
             }
           ]
         },
@@ -2546,8 +2546,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.018,
-              "porcentajeColorido": 0.8226
+              "porcentajeClaro": 0.0125,
+              "porcentajeColorido": 0.8449
             }
           ]
         },
@@ -2563,8 +2563,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0398,
-              "porcentajeColorido": 0.7001
+              "porcentajeClaro": 0.0355,
+              "porcentajeColorido": 0.6854
             }
           ]
         },
@@ -2580,8 +2580,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0024,
-              "porcentajeColorido": 0.8289
+              "porcentajeClaro": 0.0011,
+              "porcentajeColorido": 0.8402
             }
           ]
         },
@@ -2597,8 +2597,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0192,
-              "porcentajeColorido": 0.7274
+              "porcentajeClaro": 0.0148,
+              "porcentajeColorido": 0.7278
             }
           ]
         },
@@ -2614,8 +2614,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0373,
-              "porcentajeColorido": 0.8078
+              "porcentajeClaro": 0.0291,
+              "porcentajeColorido": 0.8192
             }
           ]
         },
@@ -2631,8 +2631,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.077,
-              "porcentajeColorido": 0.7656
+              "porcentajeClaro": 0.0685,
+              "porcentajeColorido": 0.7701
             }
           ]
         },
@@ -2648,8 +2648,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.044,
-              "porcentajeColorido": 0.8333
+              "porcentajeClaro": 0.0369,
+              "porcentajeColorido": 0.8451
             }
           ]
         },
@@ -2665,8 +2665,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0328,
-              "porcentajeColorido": 0.8574
+              "porcentajeClaro": 0.0278,
+              "porcentajeColorido": 0.8622
             }
           ]
         },
@@ -2682,8 +2682,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0902,
-              "porcentajeColorido": 0.8039
+              "porcentajeClaro": 0.0827,
+              "porcentajeColorido": 0.8139
             }
           ]
         },
@@ -2699,8 +2699,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1011,
-              "porcentajeColorido": 0.764
+              "porcentajeClaro": 0.0914,
+              "porcentajeColorido": 0.7705
             }
           ]
         },
@@ -2716,8 +2716,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0439,
-              "porcentajeColorido": 0.7945
+              "porcentajeClaro": 0.0352,
+              "porcentajeColorido": 0.801
             }
           ]
         },
@@ -2733,8 +2733,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0757,
-              "porcentajeColorido": 0.6718
+              "porcentajeClaro": 0.0641,
+              "porcentajeColorido": 0.6636
             }
           ]
         },
@@ -2750,8 +2750,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0616,
-              "porcentajeColorido": 0.8024
+              "porcentajeClaro": 0.0559,
+              "porcentajeColorido": 0.8138
             }
           ]
         },
@@ -2767,8 +2767,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0164,
-              "porcentajeColorido": 0.9078
+              "porcentajeClaro": 0.0098,
+              "porcentajeColorido": 0.9165
             }
           ]
         },
@@ -2784,8 +2784,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0268,
-              "porcentajeColorido": 0.7864
+              "porcentajeClaro": 0.017,
+              "porcentajeColorido": 0.8068
             }
           ]
         },
@@ -2801,8 +2801,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.112,
-              "porcentajeColorido": 0.5693
+              "porcentajeClaro": 0.1006,
+              "porcentajeColorido": 0.5783
             }
           ]
         },
@@ -2818,8 +2818,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0445,
-              "porcentajeColorido": 0.8593
+              "porcentajeClaro": 0.0386,
+              "porcentajeColorido": 0.8643
             }
           ]
         },
@@ -2835,8 +2835,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0535,
-              "porcentajeColorido": 0.8016
+              "porcentajeClaro": 0.046,
+              "porcentajeColorido": 0.811
             }
           ]
         },
@@ -2852,8 +2852,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0394,
-              "porcentajeColorido": 0.5546
+              "porcentajeClaro": 0.0373,
+              "porcentajeColorido": 0.5482
             }
           ]
         },
@@ -2869,8 +2869,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0555,
-              "porcentajeColorido": 0.7167
+              "porcentajeClaro": 0.0478,
+              "porcentajeColorido": 0.7347
             }
           ]
         },
@@ -2886,8 +2886,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0499,
-              "porcentajeColorido": 0.7176
+              "porcentajeClaro": 0.0422,
+              "porcentajeColorido": 0.738
             }
           ]
         },
@@ -2903,8 +2903,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0365,
-              "porcentajeColorido": 0.716
+              "porcentajeClaro": 0.0331,
+              "porcentajeColorido": 0.7319
             }
           ]
         },
@@ -2920,8 +2920,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0453,
-              "porcentajeColorido": 0.7017
+              "porcentajeClaro": 0.0354,
+              "porcentajeColorido": 0.7259
             }
           ]
         },
@@ -2937,8 +2937,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0579,
-              "porcentajeColorido": 0.7026
+              "porcentajeClaro": 0.0492,
+              "porcentajeColorido": 0.7199
             }
           ]
         },
@@ -2954,8 +2954,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0357,
-              "porcentajeColorido": 0.7317
+              "porcentajeClaro": 0.0313,
+              "porcentajeColorido": 0.7383
             }
           ]
         },
@@ -2971,8 +2971,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.025,
-              "porcentajeColorido": 0.7455
+              "porcentajeClaro": 0.0227,
+              "porcentajeColorido": 0.7639
             }
           ]
         },
@@ -2988,8 +2988,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0349,
-              "porcentajeColorido": 0.6031
+              "porcentajeClaro": 0.0333,
+              "porcentajeColorido": 0.6129
             }
           ]
         },
@@ -3005,8 +3005,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0353,
-              "porcentajeColorido": 0.7397
+              "porcentajeClaro": 0.0288,
+              "porcentajeColorido": 0.7583
             }
           ]
         },
@@ -3022,8 +3022,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0592,
-              "porcentajeColorido": 0.7064
+              "porcentajeClaro": 0.0517,
+              "porcentajeColorido": 0.726
             }
           ]
         },
@@ -3039,8 +3039,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0451,
-              "porcentajeColorido": 0.5654
+              "porcentajeClaro": 0.0454,
+              "porcentajeColorido": 0.5744
             }
           ]
         },
@@ -3056,8 +3056,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0312,
-              "porcentajeColorido": 0.5734
+              "porcentajeClaro": 0.0303,
+              "porcentajeColorido": 0.5803
             }
           ]
         },
@@ -3073,8 +3073,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0436,
-              "porcentajeColorido": 0.5954
+              "porcentajeClaro": 0.0434,
+              "porcentajeColorido": 0.602
             }
           ]
         },
@@ -3090,8 +3090,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0275,
-              "porcentajeColorido": 0.6556
+              "porcentajeClaro": 0.0267,
+              "porcentajeColorido": 0.6643
             }
           ]
         },
@@ -3107,8 +3107,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.044,
-              "porcentajeColorido": 0.5892
+              "porcentajeClaro": 0.0437,
+              "porcentajeColorido": 0.5964
             }
           ]
         },
@@ -3124,8 +3124,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0513,
-              "porcentajeColorido": 0.6998
+              "porcentajeClaro": 0.0449,
+              "porcentajeColorido": 0.7145
             }
           ]
         },
@@ -3141,8 +3141,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.04,
-              "porcentajeColorido": 0.589
+              "porcentajeClaro": 0.0395,
+              "porcentajeColorido": 0.5965
             }
           ]
         },
@@ -3158,8 +3158,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0196,
-              "porcentajeColorido": 0.7425
+              "porcentajeClaro": 0.0183,
+              "porcentajeColorido": 0.754
             }
           ]
         },
@@ -3175,8 +3175,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0396,
-              "porcentajeColorido": 0.7331
+              "porcentajeClaro": 0.0326,
+              "porcentajeColorido": 0.7538
             }
           ]
         },
@@ -3192,8 +3192,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0495,
-              "porcentajeColorido": 0.5828
+              "porcentajeClaro": 0.0486,
+              "porcentajeColorido": 0.5933
             }
           ]
         },
@@ -3209,8 +3209,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0419,
-              "porcentajeColorido": 0.7197
+              "porcentajeClaro": 0.0353,
+              "porcentajeColorido": 0.7351
             }
           ]
         },
@@ -3226,8 +3226,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0241,
-              "porcentajeColorido": 0.7328
+              "porcentajeClaro": 0.0196,
+              "porcentajeColorido": 0.7513
             }
           ]
         },
@@ -3243,8 +3243,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0508,
-              "porcentajeColorido": 0.7263
+              "porcentajeClaro": 0.0442,
+              "porcentajeColorido": 0.7485
             }
           ]
         },
@@ -3260,8 +3260,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0192,
-              "porcentajeColorido": 0.7274
+              "porcentajeClaro": 0.0148,
+              "porcentajeColorido": 0.7278
             }
           ]
         },
@@ -3277,8 +3277,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.04,
-              "porcentajeColorido": 0.6851
+              "porcentajeClaro": 0.039,
+              "porcentajeColorido": 0.6891
             }
           ]
         },
@@ -3294,8 +3294,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0702,
-              "porcentajeColorido": 0.5886
+              "porcentajeClaro": 0.0659,
+              "porcentajeColorido": 0.587
             }
           ]
         },
@@ -3311,8 +3311,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0215,
-              "porcentajeColorido": 0.692
+              "porcentajeClaro": 0.0205,
+              "porcentajeColorido": 0.6954
             }
           ]
         },
@@ -3328,8 +3328,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0663,
-              "porcentajeColorido": 0.59
+              "porcentajeClaro": 0.0582,
+              "porcentajeColorido": 0.5925
             }
           ]
         },
@@ -3345,8 +3345,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0223,
-              "porcentajeColorido": 0.5438
+              "porcentajeClaro": 0.0227,
+              "porcentajeColorido": 0.5489
             }
           ]
         },
@@ -3362,8 +3362,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0663,
-              "porcentajeColorido": 0.59
+              "porcentajeClaro": 0.0582,
+              "porcentajeColorido": 0.5925
             }
           ]
         },
@@ -3379,8 +3379,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0215,
-              "porcentajeColorido": 0.692
+              "porcentajeClaro": 0.0205,
+              "porcentajeColorido": 0.6954
             }
           ]
         },
@@ -3396,8 +3396,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.04,
-              "porcentajeColorido": 0.6851
+              "porcentajeClaro": 0.039,
+              "porcentajeColorido": 0.6891
             }
           ]
         },
@@ -3413,8 +3413,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0423,
-              "porcentajeColorido": 0.5834
+              "porcentajeClaro": 0.0412,
+              "porcentajeColorido": 0.5852
             }
           ]
         },
@@ -3430,8 +3430,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1067,
-              "porcentajeColorido": 0.4714
+              "porcentajeClaro": 0.1052,
+              "porcentajeColorido": 0.4771
             }
           ]
         },
@@ -3447,8 +3447,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1132,
-              "porcentajeColorido": 0.4235
+              "porcentajeClaro": 0.1139,
+              "porcentajeColorido": 0.427
             }
           ]
         },
@@ -3462,10 +3462,10 @@
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.1433,
-              "porcentajeColorido": 0.7004
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0648,
+              "porcentajeColorido": 0.784
             }
           ]
         },
@@ -3481,8 +3481,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0357,
-              "porcentajeColorido": 0.6248
+              "porcentajeClaro": 0.0345,
+              "porcentajeColorido": 0.6232
             }
           ]
         },
@@ -3498,8 +3498,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0263,
-              "porcentajeColorido": 0.6618
+              "porcentajeClaro": 0.0248,
+              "porcentajeColorido": 0.6645
             }
           ]
         },
@@ -3515,8 +3515,8 @@
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.0925,
-              "porcentajeColorido": 0.5456
+              "porcentajeClaro": 0.0914,
+              "porcentajeColorido": 0.5463
             }
           ]
         },
@@ -3525,15 +3525,15 @@
           "sku": "GGGG0324",
           "imagenes": [
             {
-              "archivo": "g11.png",
+              "archivo": "g11.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0344,
-              "porcentajeColorido": 0.6975
+              "porcentajeClaro": 0.0267,
+              "porcentajeColorido": 0.6983
             }
           ]
         },
@@ -3542,15 +3542,15 @@
           "sku": "GGGG0325",
           "imagenes": [
             {
-              "archivo": "g12.png",
+              "archivo": "g12.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
-              "estampadoClaro": true,
-              "necesitaContraste": true,
-              "porcentajeClaro": 0.085,
-              "porcentajeColorido": 0.6243
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0762,
+              "porcentajeColorido": 0.6303
             }
           ]
         },
@@ -3559,15 +3559,15 @@
           "sku": "GGGG0326",
           "imagenes": [
             {
-              "archivo": "g13.png",
+              "archivo": "g13.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0246,
-              "porcentajeColorido": 0.6508
+              "porcentajeClaro": 0.02,
+              "porcentajeColorido": 0.6431
             }
           ]
         },
@@ -3576,15 +3576,15 @@
           "sku": "GGGG0327",
           "imagenes": [
             {
-              "archivo": "g14.png",
+              "archivo": "g14.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0508,
-              "porcentajeColorido": 0.7251
+              "porcentajeClaro": 0.0502,
+              "porcentajeColorido": 0.7265
             }
           ]
         },
@@ -3593,15 +3593,15 @@
           "sku": "GGGG0328",
           "imagenes": [
             {
-              "archivo": "g15.png",
+              "archivo": "g15.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0756,
-              "porcentajeColorido": 0.4255
+              "porcentajeClaro": 0.0681,
+              "porcentajeColorido": 0.4208
             }
           ]
         },
@@ -3610,15 +3610,15 @@
           "sku": "GGGG0329",
           "imagenes": [
             {
-              "archivo": "g16.png",
+              "archivo": "g16.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1594,
-              "porcentajeColorido": 0.4252
+              "porcentajeClaro": 0.1616,
+              "porcentajeColorido": 0.4297
             }
           ]
         },
@@ -3627,15 +3627,15 @@
           "sku": "GGGG0330",
           "imagenes": [
             {
-              "archivo": "g17.png",
+              "archivo": "g17.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0458,
-              "porcentajeColorido": 0.6425
+              "porcentajeClaro": 0.0391,
+              "porcentajeColorido": 0.6576
             }
           ]
         },
@@ -3644,15 +3644,15 @@
           "sku": "GGGG0331",
           "imagenes": [
             {
-              "archivo": "g18.png",
+              "archivo": "g18.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0249,
-              "porcentajeColorido": 0.5889
+              "porcentajeClaro": 0.0245,
+              "porcentajeColorido": 0.5935
             }
           ]
         },
@@ -3661,15 +3661,15 @@
           "sku": "GGGG0332",
           "imagenes": [
             {
-              "archivo": "g19.png",
+              "archivo": "g19.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.066,
-              "porcentajeColorido": 0.5905
+              "porcentajeClaro": 0.0579,
+              "porcentajeColorido": 0.5936
             }
           ]
         },
@@ -3678,15 +3678,15 @@
           "sku": "GGGG0333",
           "imagenes": [
             {
-              "archivo": "g20.png",
+              "archivo": "g20.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0387,
-              "porcentajeColorido": 0.8275
+              "porcentajeClaro": 0.0301,
+              "porcentajeColorido": 0.8463
             }
           ]
         },
@@ -3695,15 +3695,15 @@
           "sku": "GGGG0334",
           "imagenes": [
             {
-              "archivo": "g21.png",
+              "archivo": "g21.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0617,
-              "porcentajeColorido": 0.594
+              "porcentajeClaro": 0.0576,
+              "porcentajeColorido": 0.5891
             }
           ]
         },
@@ -3712,15 +3712,15 @@
           "sku": "GGGG0335",
           "imagenes": [
             {
-              "archivo": "g22.png",
+              "archivo": "g22.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.052,
-              "porcentajeColorido": 0.7094
+              "porcentajeClaro": 0.0451,
+              "porcentajeColorido": 0.7145
             }
           ]
         },
@@ -3729,15 +3729,15 @@
           "sku": "GGGG0336",
           "imagenes": [
             {
-              "archivo": "g23.png",
+              "archivo": "g23.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0255,
-              "porcentajeColorido": 0.5953
+              "porcentajeClaro": 0.0237,
+              "porcentajeColorido": 0.5936
             }
           ]
         },
@@ -3746,15 +3746,15 @@
           "sku": "GGGG0337",
           "imagenes": [
             {
-              "archivo": "g25.png",
+              "archivo": "g25.webp",
               "vista": "front",
               "posicion": "top",
               "vistaCodigo": "F",
               "posicionCodigo": "T",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0795,
-              "porcentajeColorido": 0.5027
+              "porcentajeClaro": 0.079,
+              "porcentajeColorido": 0.5065
             }
           ]
         },
@@ -3763,15 +3763,15 @@
           "sku": "MECO0338",
           "imagenes": [
             {
-              "archivo": "MEXICO (1).png",
+              "archivo": "MEXICO (1).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1888,
-              "porcentajeColorido": 0.6211
+              "porcentajeClaro": 0.1847,
+              "porcentajeColorido": 0.6315
             }
           ]
         },
@@ -3780,15 +3780,15 @@
           "sku": "EMOM0339",
           "imagenes": [
             {
-              "archivo": "MEXICO (2).png",
+              "archivo": "MEXICO (2).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1514,
-              "porcentajeColorido": 0.5228
+              "porcentajeClaro": 0.1444,
+              "porcentajeColorido": 0.5169
             }
           ]
         },
@@ -3797,15 +3797,15 @@
           "sku": "CEXI0340",
           "imagenes": [
             {
-              "archivo": "MEXICO (3).png",
+              "archivo": "MEXICO (3).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1757,
-              "porcentajeColorido": 0.8143
+              "porcentajeClaro": 0.1922,
+              "porcentajeColorido": 0.7983
             }
           ]
         },
@@ -3814,15 +3814,15 @@
           "sku": "OMIX0341",
           "imagenes": [
             {
-              "archivo": "MEXICO (4).png",
+              "archivo": "MEXICO (4).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": false,
               "necesitaContraste": false,
-              "porcentajeClaro": 0.0546,
-              "porcentajeColorido": 0.518
+              "porcentajeClaro": 0.0397,
+              "porcentajeColorido": 0.557
             }
           ]
         },
@@ -3831,15 +3831,15 @@
           "sku": "MIXE0342",
           "imagenes": [
             {
-              "archivo": "MEXICO (5).png",
+              "archivo": "MEXICO (5).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3465,
-              "porcentajeColorido": 0.4678
+              "porcentajeClaro": 0.3648,
+              "porcentajeColorido": 0.4694
             }
           ]
         },
@@ -3848,15 +3848,15 @@
           "sku": "OCOX0343",
           "imagenes": [
             {
-              "archivo": "MEXICO (6).png",
+              "archivo": "MEXICO (6).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.1337,
-              "porcentajeColorido": 0.5048
+              "porcentajeClaro": 0.1534,
+              "porcentajeColorido": 0.486
             }
           ]
         },
@@ -3865,15 +3865,15 @@
           "sku": "CICO0344",
           "imagenes": [
             {
-              "archivo": "MEXICO (7).png",
+              "archivo": "MEXICO (7).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.199,
-              "porcentajeColorido": 0.387
+              "porcentajeClaro": 0.1532,
+              "porcentajeColorido": 0.3709
             }
           ]
         },
@@ -3882,15 +3882,15 @@
           "sku": "ICIX0345",
           "imagenes": [
             {
-              "archivo": "MEXICO (8).png",
+              "archivo": "MEXICO (8).webp",
               "vista": "front",
               "posicion": "center",
               "vistaCodigo": "F",
               "posicionCodigo": "C",
               "estampadoClaro": true,
               "necesitaContraste": true,
-              "porcentajeClaro": 0.3209,
-              "porcentajeColorido": 0.5683
+              "porcentajeClaro": 0.3268,
+              "porcentajeColorido": 0.5672
             }
           ]
         }
