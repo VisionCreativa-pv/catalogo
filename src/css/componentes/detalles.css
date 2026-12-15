@@ -2377,3 +2377,22 @@
         padding-bottom:10px;
     }
 }
+
+/* Amplía el mockup dentro del visor existente, sin cambiar el tamaño del contenedor. */
+@media (min-width:1025px) {
+    #homeProductDetails .details-shirt {
+        width:min(90%, 340px);
+    }
+}
+
+@media (max-width:1024px) {
+    #homeProductDetails .details-shirt {
+        width:min(98%, 370px);
+    }
+}
+
+#homeProductDetails .details-shirt-print {
+    width:46%;
+    height:46%;
+    left:27%;
+}
