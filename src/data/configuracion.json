@@ -56,7 +56,6 @@
     "default": {
 
       "playeras": {
-        "colorEnPortada": true,
         "normal": [
           "rosa",
           "blanco",
@@ -100,7 +99,6 @@
     "halloween": {
       "logo": "hero/Logo Hw.webp",
       "playeras": {
-        "colorEnPortada": true,
         "normal": ["blanco", "naranja", "negro"],
         "estampadoClaro": ["blanco", "naranja", "negro"],
         "porFondo": {
@@ -132,7 +130,6 @@
         "imagenSinResultados": "hero/playeras/sjudassearch.webp"
       },
       "playeras": {
-        "colorEnPortada": true,
         "normal": ["verde", "blanco", "negro"],
         "estampadoClaro": ["verde", "blanco", "negro"],
         "porFondo": {

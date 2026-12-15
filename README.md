@@ -5,7 +5,11 @@
 Configura esta opción dentro del tema correspondiente, en
 `temas.<tema>.playeras.contrasteBlanco`. Así solo se aplica cuando ese tema es
 el seleccionado en `home.tema`. Cada grupo activa el contraste y la sombra
-para los SKU indicados:
+para los SKU indicados. En las vistas del catálogo las playeras son blancas
+por defecto; solo se tiñen cuando el SKU tiene un `colorPlayera` explícito en
+la configuración del tema activo. Las paletas `normal`, `contraste` y
+`estampadoClaro`, así como `colorEnPortada`, no cambian por sí solas el color
+de la playera.
 
 ```json
 "colores": {
@@ -72,5 +76,5 @@ corresponde a uno de los colores permitidos para el tema. Por ejemplo, para
 usar `"rojo"` en `default`, agrega `"rojo"` a su lista `contraste`.
 
 Las entradas antiguas que solo contienen una cadena, por ejemplo `"SKU-A"`,
-siguen activando la sombra de contraste en la lista del tema, pero no fuerzan
-un color de playera.
+siguen activando la sombra de contraste en la lista del tema, pero la playera
+permanece blanca porque no especifican `colorPlayera`.

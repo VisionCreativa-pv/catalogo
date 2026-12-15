@@ -360,17 +360,10 @@ function renderizarProducto(producto, categoria, indiceVista = 0) {
         imagen?.necesitaContraste === true ||
         productoNecesitaContrasteBlanco(producto, configuracion);
 
-    const temaActivo =
-        configuracion?.temas?.[configuracion?.home?.tema || 'default'];
-
     const configuracionPlayera =
         obtenerConfiguracionPlayera({
             configuracion,
-            estampadoClaro: contrasteSobreBlanco,
             vista: esEspalda ? 'back' : 'front',
-            presentacion: {
-                playeraColor: temaActivo?.playeras?.colorEnPortada === true
-            },
             colorForzado: obtenerColorPlayeraContrasteBlanco(
                 producto,
                 configuracion

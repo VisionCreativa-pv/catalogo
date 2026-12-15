@@ -137,28 +137,14 @@ function obtenerFondoAleatorio(){
 }
 
 
-function obtenerPlayeraPortada(imagen, fondoTarjeta, indice, producto) {
-    const tema = configuracionActual?.temas?.[configuracionActual?.home?.tema || 'default'];
+function obtenerPlayeraPortada(imagen, producto) {
     return obtenerConfiguracionPlayera({
         configuracion: configuracionActual,
-        estampadoClaro:
-            imagen?.estampadoClaro === true ||
-            imagen?.necesitaContraste === true ||
-            producto?.necesitaContraste === true ||
-            productoNecesitaContrasteBlanco(
-                producto,
-                configuracionActual
-            ),
-        fondoTarjeta,
-        indice,
         vista: imagen?.vista === 'back' ? 'back' : 'front',
         colorForzado: obtenerColorPlayeraContrasteBlanco(
             producto,
             configuracionActual
-        ),
-        presentacion: {
-            playeraColor: tema?.playeras?.colorEnPortada === true
-        }
+        )
     });
 }
 
@@ -347,7 +333,7 @@ card.dataset.search = [
             'div'
         );
 
-    const playeraPortada = obtenerPlayeraPortada(imagen, fondoTarjeta, indice, producto);
+    const playeraPortada = obtenerPlayeraPortada(imagen, producto);
     const rutaPlayera = imagen.vista === 'back'
         ? PLAYERA_ESPALDA
         : PLAYERA_FRENTE;

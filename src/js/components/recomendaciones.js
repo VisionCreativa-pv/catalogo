@@ -179,17 +179,6 @@ function crearCardRecomendacion(
 
       configuracion,
 
-      estampadoClaro:
-        contrasteSobreBlanco,
-
-      fondoTarjeta,
-
-      indice,
-
-      presentacion: {
-        playeraColor: temaActivo?.playeras?.colorEnPortada === true
-      },
-
       vista:
         imagen.vista === 'back'
           ? 'back'
@@ -198,10 +187,7 @@ function crearCardRecomendacion(
       colorForzado: obtenerColorPlayeraContrasteBlanco(
         producto,
         configuracion
-      ),
-
-      forzarBlanco:
-        contrasteSobreBlanco
+      )
     });
 
 /* =====================================================
