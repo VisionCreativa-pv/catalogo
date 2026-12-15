@@ -4,7 +4,7 @@
     "logo": "hero/logo.png"
   },
 
-  "categoriasIgnoradas": ["san judas","DIA DE MUERTOS"],
+  "categoriasIgnoradas": ["san judas","DIA DE MUERTOS","HALLOWEEN"],
   "mostrarPestanaTodos": true,
 
   "home": {
