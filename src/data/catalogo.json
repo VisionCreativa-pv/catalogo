@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "folioSiguiente": 264,
-  "generado": "2026-12-15T00:14:12.632Z",
+  "folioSiguiente": 267,
+  "generado": "2026-12-15T00:27:01.276Z",
   "categorias": [
     {
       "nombre": "AUTOS",
@@ -2489,6 +2489,57 @@
               "necesitaContraste": true,
               "porcentajeClaro": 0.1433,
               "porcentajeColorido": 0.7004
+            }
+          ]
+        },
+        {
+          "numero": "0264",
+          "sku": "GGGG0264",
+          "imagenes": [
+            {
+              "archivo": "g10.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0357,
+              "porcentajeColorido": 0.6248
+            }
+          ]
+        },
+        {
+          "numero": "0265",
+          "sku": "GGGG0265",
+          "imagenes": [
+            {
+              "archivo": "g8.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0263,
+              "porcentajeColorido": 0.6618
+            }
+          ]
+        },
+        {
+          "numero": "0266",
+          "sku": "GGGG0266",
+          "imagenes": [
+            {
+              "archivo": "g9.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0925,
+              "porcentajeColorido": 0.5456
             }
           ]
         }
