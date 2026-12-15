@@ -1,8 +1,406 @@
 {
   "version": 4,
-  "folioSiguiente": 267,
-  "generado": "2026-12-15T00:27:01.276Z",
+  "folioSiguiente": 346,
+  "generado": "2026-12-15T18:41:10.668Z",
   "categorias": [
+    {
+      "nombre": "AÑO NUEVO",
+      "carpeta": "AÑO NUEVO",
+      "prefijo": "ANO",
+      "productos": [
+        {
+          "numero": "0267",
+          "sku": "ANOF0267",
+          "imagenes": [
+            {
+              "archivo": "¡Feliz Año Nuevo 2027 en Oro.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.015,
+              "porcentajeColorido": 0.7875
+            }
+          ]
+        },
+        {
+          "numero": "0268",
+          "sku": "OYOA0268",
+          "imagenes": [
+            {
+              "archivo": "Año Nuevo 2027 con Brillos y Champagne.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0987,
+              "porcentajeColorido": 0.6365
+            }
+          ]
+        },
+        {
+          "numero": "0269",
+          "sku": "AHON0269",
+          "imagenes": [
+            {
+              "archivo": "Año Nuevo 2027 con champagne.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0884,
+              "porcentajeColorido": 0.7683
+            }
+          ]
+        },
+        {
+          "numero": "0270",
+          "sku": "RELD0270",
+          "imagenes": [
+            {
+              "archivo": "Árbol navideño arcoíris brillante.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.6389,
+              "porcentajeColorido": 0.3155
+            }
+          ]
+        },
+        {
+          "numero": "0271",
+          "sku": "IBIS0271",
+          "imagenes": [
+            {
+              "archivo": "Brindis de Fin de Año 2027 (1).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1623,
+              "porcentajeColorido": 0.5033
+            }
+          ]
+        },
+        {
+          "numero": "0272",
+          "sku": "INRA0272",
+          "imagenes": [
+            {
+              "archivo": "Brindis de Fin de Año 2027.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1115,
+              "porcentajeColorido": 0.6771
+            }
+          ]
+        },
+        {
+          "numero": "0273",
+          "sku": "OOBN0273",
+          "imagenes": [
+            {
+              "archivo": "Brindis Dorado de Fin de Año 2027 (1).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.191,
+              "porcentajeColorido": 0.2131
+            }
+          ]
+        },
+        {
+          "numero": "0274",
+          "sku": "ODOO0274",
+          "imagenes": [
+            {
+              "archivo": "Brindis Dorado de Fin de Año 2027.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.191,
+              "porcentajeColorido": 0.2131
+            }
+          ]
+        },
+        {
+          "numero": "0275",
+          "sku": "DEGC0275",
+          "imagenes": [
+            {
+              "archivo": "Diseño tipográfico ¡Feliz Año Nuevo!.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0031,
+              "porcentajeColorido": 0.0936
+            }
+          ]
+        },
+        {
+          "numero": "0276",
+          "sku": "VNOO0276",
+          "imagenes": [
+            {
+              "archivo": "Emblema Dorado de Feliz Año Nuevo 2027.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0516,
+              "porcentajeColorido": 0.7143
+            }
+          ]
+        },
+        {
+          "numero": "0277",
+          "sku": "EEFB0277",
+          "imagenes": [
+            {
+              "archivo": "Emblema festivo de Año Nuevo 2027.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1128,
+              "porcentajeColorido": 0.6062
+            }
+          ]
+        },
+        {
+          "numero": "0278",
+          "sku": "ONDM0278",
+          "imagenes": [
+            {
+              "archivo": "Familia celebra Fin de Año 2027.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1096,
+              "porcentajeColorido": 0.5593
+            }
+          ]
+        },
+        {
+          "numero": "0279",
+          "sku": "AEOI0279",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027 Brillante.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.108,
+              "porcentajeColorido": 0.6452
+            }
+          ]
+        },
+        {
+          "numero": "0280",
+          "sku": "DNER0280",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027 con Brindis y Fuegos Artificiales (1).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3324,
+              "porcentajeColorido": 0.2994
+            }
+          ]
+        },
+        {
+          "numero": "0281",
+          "sku": "NRFN0281",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027 con Brindis y Fuegos Artificiales.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3605,
+              "porcentajeColorido": 0.3612
+            }
+          ]
+        },
+        {
+          "numero": "0282",
+          "sku": "DOOR0282",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027 Dorado (1).png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0966,
+              "porcentajeColorido": 0.587
+            }
+          ]
+        },
+        {
+          "numero": "0283",
+          "sku": "OAEO0283",
+          "imagenes": [
+            {
+              "archivo": "FELIZ Año Nuevo 2027 Dorado (2).png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0349,
+              "porcentajeColorido": 0.7071
+            }
+          ]
+        },
+        {
+          "numero": "0284",
+          "sku": "OINU0284",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027 Dorado.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3242,
+              "porcentajeColorido": 0.3112
+            }
+          ]
+        },
+        {
+          "numero": "0285",
+          "sku": "UZOE0285",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027 Festivo.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0876,
+              "porcentajeColorido": 0.6332
+            }
+          ]
+        },
+        {
+          "numero": "0286",
+          "sku": "LUZI0286",
+          "imagenes": [
+            {
+              "archivo": "Feliz Año Nuevo 2027__end__.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.2827,
+              "porcentajeColorido": 0.7003
+            }
+          ]
+        },
+        {
+          "numero": "0287",
+          "sku": "NAFO0287",
+          "imagenes": [
+            {
+              "archivo": "Fin de Año 2027 con Brindis Dorado.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0297,
+              "porcentajeColorido": 0.238
+            }
+          ]
+        },
+        {
+          "numero": "0288",
+          "sku": "OLLR0288",
+          "imagenes": [
+            {
+              "archivo": "Globos arcoíris 2027 con brillo dorado.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0288,
+              "porcentajeColorido": 0.9661
+            }
+          ]
+        },
+        {
+          "numero": "0289",
+          "sku": "POIA0289",
+          "imagenes": [
+            {
+              "archivo": "Merry Christmas con copos de nieve.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3529,
+              "porcentajeColorido": 0.2549
+            }
+          ]
+        }
+      ]
+    },
     {
       "nombre": "AUTOS",
       "carpeta": "AUTOS",
@@ -445,7 +843,586 @@
       "nombre": "HALLOWEEN",
       "carpeta": "HALLOWEEN",
       "prefijo": "HAL",
-      "productos": []
+      "productos": [
+        {
+          "numero": "0290",
+          "sku": "APGB0290",
+          "imagenes": [
+            {
+              "archivo": "¡BOO! Pegajoso entre telarañas y murciélagos.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0068,
+              "porcentajeColorido": 0.6847
+            }
+          ]
+        },
+        {
+          "numero": "0291",
+          "sku": "RERR0291",
+          "imagenes": [
+            {
+              "archivo": "Amigos del horror_ rostros icónicos.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1476,
+              "porcentajeColorido": 0.3109
+            }
+          ]
+        },
+        {
+          "numero": "0292",
+          "sku": "EIGL0292",
+          "imagenes": [
+            {
+              "archivo": "Amigos del terror en caricatura.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1608,
+              "porcentajeColorido": 0.3828
+            }
+          ]
+        },
+        {
+          "numero": "0293",
+          "sku": "AIDM0293",
+          "imagenes": [
+            {
+              "archivo": "Amigos en la Van Psicodélica.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0878,
+              "porcentajeColorido": 0.5142
+            }
+          ]
+        },
+        {
+          "numero": "0294",
+          "sku": "AAAA0294",
+          "imagenes": [
+            {
+              "archivo": "araña..png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1476,
+              "porcentajeColorido": 0.664
+            }
+          ]
+        },
+        {
+          "numero": "0295",
+          "sku": "OUOS0295",
+          "imagenes": [
+            {
+              "archivo": "BOO Monstruoso de Halloween.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0862,
+              "porcentajeColorido": 0.2853
+            }
+          ]
+        },
+        {
+          "numero": "0296",
+          "sku": "YNUV0296",
+          "imagenes": [
+            {
+              "archivo": "Boo-y Ghoul Uncle Loves You.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.2042,
+              "porcentajeColorido": 0.4244
+            }
+          ]
+        },
+        {
+          "numero": "0297",
+          "sku": "GHMT0297",
+          "imagenes": [
+            {
+              "archivo": "ChatGPT Image 28 sept 2026, 02_49_14 p.m..png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0328,
+              "porcentajeColorido": 0.5148
+            }
+          ]
+        },
+        {
+          "numero": "0298",
+          "sku": "ITIG0298",
+          "imagenes": [
+            {
+              "archivo": "ChatGPT Image 28 sept 2026, 02_51_03 p.m..png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0141,
+              "porcentajeColorido": 0.5329
+            }
+          ]
+        },
+        {
+          "numero": "0299",
+          "sku": "TCEM0299",
+          "imagenes": [
+            {
+              "archivo": "ChatGPT Image 28 sept 2026, 03_07_18 p.m..png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0155,
+              "porcentajeColorido": 0.3722
+            }
+          ]
+        },
+        {
+          "numero": "0300",
+          "sku": "AGTC0300",
+          "imagenes": [
+            {
+              "archivo": "ChatGPT Image 28 sept 2026, 03_35_39 p.m..png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0099,
+              "porcentajeColorido": 0.6643
+            }
+          ]
+        },
+        {
+          "numero": "0301",
+          "sku": "EPET0301",
+          "imagenes": [
+            {
+              "archivo": "ChatGPT Image 28 sept 2026, 03_47_58 p.m..png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0844,
+              "porcentajeColorido": 0.4596
+            }
+          ]
+        },
+        {
+          "numero": "0302",
+          "sku": "GTGI0302",
+          "imagenes": [
+            {
+              "archivo": "ChatGPT Image 28 sept 2026, 04_01_54 p.m..png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.0844,
+              "porcentajeColorido": 0.4596
+            }
+          ]
+        },
+        {
+          "numero": "0303",
+          "sku": "SLLE0303",
+          "imagenes": [
+            {
+              "archivo": "Costillas dulces con corazón brillante.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.2912,
+              "porcentajeColorido": 0.2282
+            }
+          ]
+        },
+        {
+          "numero": "0304",
+          "sku": "ZICT0304",
+          "imagenes": [
+            {
+              "archivo": "Fantasma Halloween con calabaza y murciélagos.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.2095,
+              "porcentajeColorido": 0.3224
+            }
+          ]
+        },
+        {
+          "numero": "0305",
+          "sku": "EAWA0305",
+          "imagenes": [
+            {
+              "archivo": "Fantasma y letras de Halloween coloridas.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3355,
+              "porcentajeColorido": 0.4022
+            }
+          ]
+        },
+        {
+          "numero": "0306",
+          "sku": "HEAS0306",
+          "imagenes": [
+            {
+              "archivo": "Fiesta Halloween_ Boo y Calabazas.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0061,
+              "porcentajeColorido": 0.5644
+            }
+          ]
+        },
+        {
+          "numero": "0307",
+          "sku": "TSNO0307",
+          "imagenes": [
+            {
+              "archivo": "ghostone.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.117,
+              "porcentajeColorido": 0.7337
+            }
+          ]
+        },
+        {
+          "numero": "0308",
+          "sku": "AOLE0308",
+          "imagenes": [
+            {
+              "archivo": "HALLOWEN002.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0272,
+              "porcentajeColorido": 0.3985
+            }
+          ]
+        },
+        {
+          "numero": "0309",
+          "sku": "HNLA0309",
+          "imagenes": [
+            {
+              "archivo": "HALLOWEN003.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.019,
+              "porcentajeColorido": 0.4953
+            }
+          ]
+        },
+        {
+          "numero": "0310",
+          "sku": "WHNL0310",
+          "imagenes": [
+            {
+              "archivo": "HALLOWEN006.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.102,
+              "porcentajeColorido": 0.609
+            }
+          ]
+        },
+        {
+          "numero": "0311",
+          "sku": "OLEW0311",
+          "imagenes": [
+            {
+              "archivo": "HALLOWEN007.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0718,
+              "porcentajeColorido": 0.3603
+            }
+          ]
+        },
+        {
+          "numero": "0312",
+          "sku": "HNLA0312",
+          "imagenes": [
+            {
+              "archivo": "HALLOWEN01.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0346,
+              "porcentajeColorido": 0.427
+            }
+          ]
+        },
+        {
+          "numero": "0313",
+          "sku": "LNNW0313",
+          "imagenes": [
+            {
+              "archivo": "hallowenbruja.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1415,
+              "porcentajeColorido": 0.6841
+            }
+          ]
+        },
+        {
+          "numero": "0314",
+          "sku": "AEAB0314",
+          "imagenes": [
+            {
+              "archivo": "hallowenfacecalabaza.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1172,
+              "porcentajeColorido": 0.7305
+            }
+          ]
+        },
+        {
+          "numero": "0315",
+          "sku": "VWHE0315",
+          "imagenes": [
+            {
+              "archivo": "hallowenfacefive.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1251,
+              "porcentajeColorido": 0.7152
+            }
+          ]
+        },
+        {
+          "numero": "0316",
+          "sku": "EOFN0316",
+          "imagenes": [
+            {
+              "archivo": "hallowenfacefour.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.142,
+              "porcentajeColorido": 0.6723
+            }
+          ]
+        },
+        {
+          "numero": "0317",
+          "sku": "OOCW0317",
+          "imagenes": [
+            {
+              "archivo": "hallowenfaceone.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1252,
+              "porcentajeColorido": 0.7134
+            }
+          ]
+        },
+        {
+          "numero": "0318",
+          "sku": "AOLE0318",
+          "imagenes": [
+            {
+              "archivo": "hallowenfacethre.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1414,
+              "porcentajeColorido": 0.6766
+            }
+          ]
+        },
+        {
+          "numero": "0319",
+          "sku": "TOLA0319",
+          "imagenes": [
+            {
+              "archivo": "hallowenfacetwo.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1143,
+              "porcentajeColorido": 0.7387
+            }
+          ]
+        },
+        {
+          "numero": "0320",
+          "sku": "ANAO0320",
+          "imagenes": [
+            {
+              "archivo": "hallowenluna.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1356,
+              "porcentajeColorido": 0.69
+            }
+          ]
+        },
+        {
+          "numero": "0321",
+          "sku": "EEHA0321",
+          "imagenes": [
+            {
+              "archivo": "hallowensqueletoon.png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1301,
+              "porcentajeColorido": 0.7039
+            }
+          ]
+        },
+        {
+          "numero": "0322",
+          "sku": "EDEC0322",
+          "imagenes": [
+            {
+              "archivo": "Íconos del terror en el sofá de Friends.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1239,
+              "porcentajeColorido": 0.392
+            }
+          ]
+        },
+        {
+          "numero": "0323",
+          "sku": "WRLS0323",
+          "imagenes": [
+            {
+              "archivo": "Ilustración de Halloween con gatitos y calabazas.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1462,
+              "porcentajeColorido": 0.424
+            }
+          ]
+        }
+      ]
     },
     {
       "nombre": "NAVIDAD",
@@ -2540,6 +3517,380 @@
               "necesitaContraste": true,
               "porcentajeClaro": 0.0925,
               "porcentajeColorido": 0.5456
+            }
+          ]
+        },
+        {
+          "numero": "0324",
+          "sku": "GGGG0324",
+          "imagenes": [
+            {
+              "archivo": "g11.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0344,
+              "porcentajeColorido": 0.6975
+            }
+          ]
+        },
+        {
+          "numero": "0325",
+          "sku": "GGGG0325",
+          "imagenes": [
+            {
+              "archivo": "g12.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.085,
+              "porcentajeColorido": 0.6243
+            }
+          ]
+        },
+        {
+          "numero": "0326",
+          "sku": "GGGG0326",
+          "imagenes": [
+            {
+              "archivo": "g13.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0246,
+              "porcentajeColorido": 0.6508
+            }
+          ]
+        },
+        {
+          "numero": "0327",
+          "sku": "GGGG0327",
+          "imagenes": [
+            {
+              "archivo": "g14.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0508,
+              "porcentajeColorido": 0.7251
+            }
+          ]
+        },
+        {
+          "numero": "0328",
+          "sku": "GGGG0328",
+          "imagenes": [
+            {
+              "archivo": "g15.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0756,
+              "porcentajeColorido": 0.4255
+            }
+          ]
+        },
+        {
+          "numero": "0329",
+          "sku": "GGGG0329",
+          "imagenes": [
+            {
+              "archivo": "g16.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1594,
+              "porcentajeColorido": 0.4252
+            }
+          ]
+        },
+        {
+          "numero": "0330",
+          "sku": "GGGG0330",
+          "imagenes": [
+            {
+              "archivo": "g17.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0458,
+              "porcentajeColorido": 0.6425
+            }
+          ]
+        },
+        {
+          "numero": "0331",
+          "sku": "GGGG0331",
+          "imagenes": [
+            {
+              "archivo": "g18.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0249,
+              "porcentajeColorido": 0.5889
+            }
+          ]
+        },
+        {
+          "numero": "0332",
+          "sku": "GGGG0332",
+          "imagenes": [
+            {
+              "archivo": "g19.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.066,
+              "porcentajeColorido": 0.5905
+            }
+          ]
+        },
+        {
+          "numero": "0333",
+          "sku": "GGGG0333",
+          "imagenes": [
+            {
+              "archivo": "g20.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0387,
+              "porcentajeColorido": 0.8275
+            }
+          ]
+        },
+        {
+          "numero": "0334",
+          "sku": "GGGG0334",
+          "imagenes": [
+            {
+              "archivo": "g21.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0617,
+              "porcentajeColorido": 0.594
+            }
+          ]
+        },
+        {
+          "numero": "0335",
+          "sku": "GGGG0335",
+          "imagenes": [
+            {
+              "archivo": "g22.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.052,
+              "porcentajeColorido": 0.7094
+            }
+          ]
+        },
+        {
+          "numero": "0336",
+          "sku": "GGGG0336",
+          "imagenes": [
+            {
+              "archivo": "g23.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0255,
+              "porcentajeColorido": 0.5953
+            }
+          ]
+        },
+        {
+          "numero": "0337",
+          "sku": "GGGG0337",
+          "imagenes": [
+            {
+              "archivo": "g25.png",
+              "vista": "front",
+              "posicion": "top",
+              "vistaCodigo": "F",
+              "posicionCodigo": "T",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0795,
+              "porcentajeColorido": 0.5027
+            }
+          ]
+        },
+        {
+          "numero": "0338",
+          "sku": "MECO0338",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (1).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1888,
+              "porcentajeColorido": 0.6211
+            }
+          ]
+        },
+        {
+          "numero": "0339",
+          "sku": "EMOM0339",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (2).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1514,
+              "porcentajeColorido": 0.5228
+            }
+          ]
+        },
+        {
+          "numero": "0340",
+          "sku": "CEXI0340",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (3).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1757,
+              "porcentajeColorido": 0.8143
+            }
+          ]
+        },
+        {
+          "numero": "0341",
+          "sku": "OMIX0341",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (4).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": false,
+              "necesitaContraste": false,
+              "porcentajeClaro": 0.0546,
+              "porcentajeColorido": 0.518
+            }
+          ]
+        },
+        {
+          "numero": "0342",
+          "sku": "MIXE0342",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (5).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3465,
+              "porcentajeColorido": 0.4678
+            }
+          ]
+        },
+        {
+          "numero": "0343",
+          "sku": "OCOX0343",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (6).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.1337,
+              "porcentajeColorido": 0.5048
+            }
+          ]
+        },
+        {
+          "numero": "0344",
+          "sku": "CICO0344",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (7).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.199,
+              "porcentajeColorido": 0.387
+            }
+          ]
+        },
+        {
+          "numero": "0345",
+          "sku": "ICIX0345",
+          "imagenes": [
+            {
+              "archivo": "MEXICO (8).png",
+              "vista": "front",
+              "posicion": "center",
+              "vistaCodigo": "F",
+              "posicionCodigo": "C",
+              "estampadoClaro": true,
+              "necesitaContraste": true,
+              "porcentajeClaro": 0.3209,
+              "porcentajeColorido": 0.5683
             }
           ]
         }
