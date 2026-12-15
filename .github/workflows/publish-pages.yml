@@ -72,6 +72,7 @@ jobs:
       - name: Upload dist
         uses: actions/upload-pages-artifact@v5
         with:
+          # Reruns retain previous artifacts, so each attempt needs its own name.
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist
 
